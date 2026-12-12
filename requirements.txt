@@ -1,0 +1,7 @@
+# Python 3.14. Create the venv from the project root:
+#   python -m venv venv
+#   venv\Scripts\python -m pip install -r requirements.txt
+
+rich>=15.0          # Stack.py
+PySide6>=6.12       # ScreenQt.py (--ui qt, the default)
+windows-curses>=2.4; sys_platform == "win32"   # ScreenCurses.py (--ui curses); built in elsewhere
