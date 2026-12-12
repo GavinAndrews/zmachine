@@ -1,0 +1,2023 @@
+
+[Transcript started: C:\Users\Gavin\Documents\Projects\software\infocom\gameplay\trinity\transcript_261212_01.txt]
+                                                                                
+Copyright (C)1986 Infocom, Inc. All rights reserved.
+
+[Press any key to begin.]
+                                                                                
+Sharp words between the superpowers. Tanks in East Berlin. And now, reports the BBC, rumors of a satellite blackout. It’s enough to spoil your continental breakfast.
+
+But the world will have to wait. This is the last day of your $599 London Getaway Package, and you’re determined to soak up as much of that authentic English ambience as you can. So you’ve left the tour bus behind, ditched the camera and escaped to Hyde Park for a contemplative stroll through the Kensington Gardens.
+
+Palace Gate
+
+A tide of perambulators surges north along the crowded Broad Walk. Shaded glades stretch away to the northeast, and a hint of color marks the western edge of the Flower Walk.
+Palace Gate
+>restore
+Restore from file: 
+> save_260718_02.sav
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner scratches impatiently on the ground.
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+Base of Tower
+>nw
+You put one boot forward.
+
+Whoosh! The desert streaks past in a dizzy rush of color.
+
+Northwest of Tower
+
+Stubby poles draped with instrument lines follow a paved road northwest into the desert, while a dirt trail curves away to the south.
+
+The tower is a dim outline against the southeast mountains.
+
+Your boots are tingling with energy.
+             Northwest of Tower
+>nw
+Whoosh! The desert streaks past.
+
+Paved Road
+
+A paved road leads northwest across the gray desert, and southeast towards the tower.
+                  Paved Road
+>nw
+The ground blurs beneath your feet.
+
+Paved Road
+
+Your eyes follow the instrument lines northwest, where a cluster of shelters and searchlights is visible on the horizon. The paved road continues in that direction, and also leads southwest.
+
+An abandoned jeep is parked nearby.
+          Paved Road
+>enter jeep
+[opening the door first]
+
+You climb into the jeep.
+
+Jeep
+
+Comfort was clearly not a consideration in the design of this jeep. The seat is narrow and hard, and your shin is scrunched up against a radio bolted to the floor.
+
+Whoever was driving this jeep left it in an awful hurry. There’s a wallet on the floor at your feet.
+          Jeep
+>examine dial
+The dial is calibrated with numbers from 20 to 80. Right now it’s set to 67.
+
+[Your score just went up by 3 points. The total is now 74 out of 100.]
+
+The lemming in the cage sniffs the air inquisitively.
+
+>raise antenna
+You pull the antenna out of the walkie-talkie, extending it to its full length.
+
+>set walkie to 67
+[the walkie-talkie]
+
+You move the slider until it points to the number 67.
+
+[Your score just went up by 3 points. The total is now 77 out of 100.]
+
+>exit jeep
+You clamber out of the jeep.
+
+Paved Road
+
+The roadrunner prances to your side.
+    Paved Road
+>se
+You streak across the desert.
+
+Paved Road
+          Paved Road
+>se
+You zoom over the landscape.
+
+Northwest of Tower
+          Northwest of Tower
+>se
+The desert streaks past.
+
+Base of Tower
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+                  Base of Tower
+>se
+The ground blurs beneath your feet.
+
+Shallow Crater
+
+You’re standing at the edge of a shallow depression in the desert floor, a few hundred feet across. The ground within is gray and pulverized, as if by a powerful explosion.
+
+A paved road leads southeast into the desert, and northwest towards the tower.
+             Shallow Crater
+>se
+You streak across the desert.
+
+Northwest of Ranch
+
+You’re at the northwest corner of a stone wall. A closed iron gate leads in to a dilapidated ranch house.
+
+A paved road bears northwest into the desert. Other paths curve east and south, along the wall’s perimeter.
+              Northwest of Ranch
+>e
+You zoom over the landscape.
+
+Northeast of Ranch
+
+A dilapidated ranch house stands nearby, bounded by dusty patches of ground and a low stone wall. Paths lead south and east, on either side of a cement reservoir. A paved road bends off to the west.
+
+The lemming in the cage trembles with agitation.
+                  Northeast of Ranch
+>s
+Front Yard
+
+This patch of ground lies between the ranch house to the west, and a huge cement reservoir to the east. Well-worn paths curve north and south, around the stone wall enclosing the house. Other trails skirt the reservoir on either side.
+
+A ramp slopes up through a gap in the stone wall, ending on a raised deck.
+
+The roadrunner hops into view.
+                  Front Yard
+>u
+You ascend the ramp.
+
+Front Deck
+
+You’re on a raised deck attached to the east side of the ranch house. Two closed doors, one at the deck’s left corner and one at the right, lead inside. A gentle ramp slopes down to the front yard.
+
+The roadrunner reappears.
+          Front Deck
+>open right door
+You open the right door.
+
+>enter right door
+Assembly Room
+
+Whoever used this room was paranoid about dirt. The floor is swept spotless, and the edges of both windows are carefully sealed with tape. An open front door leads east, and there’s an open closet door in the north wall. Other exits lead south and west.
+
+A workbench covered with loose sheets of brown paper runs along the north wall. You see bits of wire and other debris scattered across the paper.
+
+You turn to face an urgent noise behind you. Your heart skips a beat. Two tiny eyes, bright with hunger, black with menace, are glaring at you from only a few feet away.
+
+You hear the noise again. It’s like a pebble in an empty can.
+
+The rattlesnake rears its wedge-shaped head. It looks as if it’s about to strike!
+
+The roadrunner trots into the room and freezes. Tension mounts as snake and bird study one another, their eyes bright with familiar hatred.
+
+Suddenly the roadrunner explodes into action! It dances around the snake, fluttering off the walls as it tries to grab the hissing reptile in its beak. But the room isn’t big enough to support this style of attack; and after a few very close calls, the roadrunner abandons the fray and retreats with a squall of frustration.
+
+The lemming sees the rattlesnake and begins to tremble.
+          Assembly Room
+>n
+You beat a hasty retreat from the rattlesnake.
+
+Closet
+
+There’s barely enough room to turn around in this puny closet. Its single open door is in the south wall.
+
+The rattlesnake lurks just outside the open door. It looks as if it’s about to strike!
+
+The lemming covers its face with its paws and trembles.
+             Closet
+>close door
+You close the closet door.
+
+It’s completely dark.
+      Darkness
+>turn lantern on
+Click. The lantern emits a warm, yellow beam.
+
+Closet
+
+There’s barely enough room to turn around in this puny closet. Its single closed door is in the south wall.
+        Closet
+>open cage
+You open the birdcage.
+
+The lemming scrambles out of the cage and plops to the floor.
+
+>open door
+You open the closet door.
+
+The rattlesnake lurks just outside the open door. It looks as if it’s about to strike!
+
+The lemming scrambles through the open closet door, straight into the fangs of the rattlesnake.
+
+The lemming twitches for a while as the venom takes effect. Then the snake drags its prize across the floor, shakes its tail once for effect and slithers out of sight.
+
+[Your score just went up by 3 points. The total is now 80 out of 100.]
+
+>turn lantern off
+You turn off the lantern’s switch.
+
+>s
+Assembly Room
+
+A workbench covered with loose sheets of brown paper runs along the north wall. You see bits of wire and other debris scattered across the paper.
+
+The roadrunner races to your side.
+      Assembly Room
+>move paper
+As you lift the edge of the paper a screwdriver rolls out from underneath and lands on your foot. Ouch!
+
+>take screwdriver
+You pick up the screwdriver.
+
+[Your score just went up by 1 point. The total is now 81 out of 100.]
+
+The roadrunner looks up at you inquisitively.
+
+>
+[Saving to: C:/Users/Gavin/Documents/Projects/software/infocom/infocomm/save.qzl]
+look
+Assembly Room
+
+Whoever used this room was paranoid about dirt. The floor is swept spotless, and the edges of both windows are carefully sealed with tape. An open front door leads east, and there’s an open closet door in the north wall. Other exits lead south and west.
+
+The roadrunner emits a brief squawk.
+
+A workbench covered with loose sheets of brown paper runs along the north wall. You see bits of wire and other debris scattered across the paper.
+
+>save 
+Save to file: 
+> save_261212_02.sav
+[Saving to save_261212_02.sav]
+
+[SAVE completed.]
+                                                                                Assembly Room
+>s
+Southeast Room
+
+Something about this room gives you the impression that it was hastily vacated. The front door in the east wall is closed. Other exits lead north and west.
+
+The roadrunner reappears at your side.
+             Southeast Room
+>w
+Kitchen
+
+Disconnected stove pipes and an open cupboard with a steak knife in it are the only evidence of this room’s identity. A closed outer door in the west wall leads out to a hallway. Other exits lead north and east.
+
+The roadrunner reappears.
+              Kitchen
+>take knife
+You take the steak knife out of the cupboard.
+
+[Your score just went up by 1 point. The total is now 82 out of 100.]
+
+>put knife in pocket
+You put the steak knife in your pocket.
+
+The roadrunner watches every move you make.
+
+>open outer door
+You open the outer door.
+
+>w
+Hallway
+
+This short hallway opens outdoors to the north and south. An open outer door leads east into a kitchen. Turning west, you see a stairway descending into darkness.
+
+The roadrunner struts to your side.
+       Hallway
+>n
+Back Yard
+
+This patch of dust lies within the elbow of the ranch house, and is enclosed by a stone wall to the north and west.
+
+An open hallway leads south, into the house. There’s also a closed screen door to the east, and a closed iron gate in the northwest corner of the stone wall.
+
+The roadrunner prances to your side.
+       Back Yard
+>open iron gate
+You open the iron gate.
+
+>out
+Northwest of Ranch
+
+The roadrunner hops to your side.
+         Northwest of Ranch
+>e
+The desert streaks past.
+
+Northeast of Ranch
+                  Northeast of Ranch
+>e
+The ground blurs beneath your feet.
+
+North of Reservoir
+
+You’re resting at the north side of a big cement reservoir. Dusty paths curve west and southwest around a ranch house, and a trail leads southeast to the base of a windmill.
+                  North of Reservoir
+>put bag in cage
+You put the bag of crumbs into the birdcage.
+
+>close cage
+You close the birdcage.
+
+The roadrunner races into view.
+
+The bird spies the paper bag inside the birdcage, and blinks at it hungrily.
+
+>drop cage
+Dropped.
+
+>drop walkie
+[the walkie-talkie]
+
+You put down the walkie-talkie.
+
+The roadrunner scoots between your legs.
+
+>turn lantern on
+Click. The lantern emits a warm, yellow beam.
+
+>se
+You streak across the desert.
+
+Under the Windmill
+
+A squat wooden windmill rises overhead, its dark timbers tapering up to a square landing that overlooks the east side of an adjacent reservoir.
+
+The bottom rungs of a ladder are just within reach.
+
+The lantern’s light is getting dimmer.
+                  Under the Windmill
+>u
+The ladder squeaks and complains as you ascend.
+
+Windmill
+
+You’re on a square landing near the top of the windmill. The rotting planks underfoot creak ominously as you stand on them.
+
+A rickety ladder leads downward.
+
+Somebody has left a nice pair of binoculars at the landing’s edge.
+
+The landing creaks under your weight. It isn’t in very good shape.
+                  Windmill
+>take binoculars
+A loud, plaintive creak makes you draw your hand back in alarm. You hold your breath as the landing sways uncertainly for a moment, back and forth. Then all is still.
+
+Slowly, carefully, you stretch your arm towards the pair of binoculars...
+
+Crack! The landing tips wildly under your feet. You manage a brief, hysterical shriek...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+... and your mouth fills with water.
+
+Reservoir
+
+You’re treading water in a big cement reservoir, too deep for your feet to touch bottom.
+        Reservoir
+>d
+[holding your breath first]
+
+You sink below the surface.
+
+Underwater
+
+Suspended particles of muck swirl in the beam of the lantern. It’s impossible to see more than a few feet.
+
+You see a pair of binoculars, a lantern (providing light) and a screwdriver here.
+         Underwater
+>take all
+The pair of binoculars: Taken.
+
+[Your score just went up by 1 point. The total is now 83 out of 100.]
+The lantern: Taken.
+The screwdriver: Taken.
+
+>turn lantern off
+You turn off the lantern’s switch.
+
+It’s completely dark.
+
+You can’t hold your breath much longer.
+          Darkness
+>u
+You rise to the surface, gasping for air.
+
+Reservoir
+        Reservoir
+>s
+You climb out of the reservoir.
+
+Edge of Reservoir
+
+You’re on the edge of a big concrete reservoir, filled with dark water. A short flight of steps leads down to the ground.
+         Edge of Reservoir
+>d
+You descend the stairway.
+
+South of Reservoir
+
+You’re near the south side of a big cement reservoir. Dusty paths lead west and northwest around a ranch house. Another curves northeast, to the base of a windmill.
+
+A stairway climbs up to the reservoir’s edge.
+
+The roadrunner struts into view.
+                 South of Reservoir
+>ne
+You zoom over the landscape.
+
+Under the Windmill
+
+A squat wooden windmill rises overhead, its dark timbers tapering up to a broken landing that’s tilted over the east side of an adjacent reservoir.
+
+The bottom rungs of a ladder are just within reach.
+                  Under the Windmill
+>nw
+The desert streaks past.
+
+North of Reservoir
+
+You see a walkie-talkie and a birdcage here. Inside the birdcage you see a bag of crumbs.
+                  North of Reservoir
+>wear binoculars
+You put on the pair of binoculars.
+
+>drop lantern
+You drop the lantern.
+
+The roadrunner prances to your side.
+
+>take cage
+You pick up the birdcage.
+
+>take walkie
+[the walkie-talkie]
+
+Taken.
+
+The roadrunner is eyeing you with interest.
+
+>w
+The ground blurs beneath your feet.
+
+Northeast of Ranch
+                  Northeast of Ranch
+>w
+You streak across the desert.
+
+Northwest of Ranch
+                  Northwest of Ranch
+>sw
+You zoom over the landscape.
+
+Desert
+
+The desert around you is flat and empty. Only the distant tower relieves the monotony of the landscape.
+                  Desert
+>w
+The desert streaks past.
+
+Paved Road
+
+A paved road, straight and level, bears in a north/south line across the desert.
+      Paved Road
+>s
+The ground blurs beneath your feet.
+
+Paved Road
+
+A paved road bears north and south across the desert. Another road bends northwest, and a dirt trail wanders off to the southeast.
+          Paved Road
+>s
+You streak across the desert.
+
+You run for cover at the sound of a nearby voice.
+
+Behind the Shed
+
+You’re hiding behind a small storage shed.
+
+Peeking around the corner, you see a large earth-covered shelter immediately to the northeast. Several jeeps, manned by nervous GIs, are parked around the shelter’s open entrance.
+
+Muted voices and crackling radios can be heard inside the shelter.
+
+A thin man is standing just inside the bunker’s entrance.
+
+With a nervous sigh, the thin man disappears into the shelter.
+          Behind the Shed
+>examine bunker with binoculars
+You focus the binoculars on the shelter.
+
+The inside of the shelter is only about twenty feet square. Every inch is crowded with technicians, tending racks filled with electrical equipment.
+
+One technician is hunched over a stool, clutching a microphone. The tension in his grasp is reflected on every face.
+
+As your eyes take in the maze of equipment, you notice a long wooden box, similar to the one you saw under the tower. A steel key is visible in its open padlock.
+
+[Your score just went up by 3 points. The total is now 86 out of 100.]
+
+>look
+Behind the Shed
+
+You’re hiding behind a small storage shed.
+
+Peeking around the corner, you see a large earth-covered shelter immediately to the northeast. Several jeeps, manned by nervous GIs, are parked around the shelter’s open entrance.
+
+Muted voices and crackling radios can be heard inside the shelter.
+
+The roadrunner reappears.
+
+>ask roadrunner to get steel key
+The roadrunner nods brightly.
+
+You hold your breath as a gray torpedo scoots under the jeeps and disappears into the shelter. The busy technicians fail to notice the fearless creature plucking the key from its padlock.
+
+Triumphantly, the roadrunner prances back to your side and deposits the key at your feet.
+
+[Your score just went up by 3 points. The total is now 89 out of 100.]
+
+>take key
+You pick up the steel key.
+
+[Your score just went up by 1 point. The total is now 90 out of 100.]
+
+>n
+You zoom over the landscape.
+
+Paved Road
+               Paved Road
+>n
+The desert streaks past.
+
+Paved Road
+          Paved Road
+>n
+The ground blurs beneath your feet.
+
+South of Tower
+
+A paved road bears north towards the tower, and south into the desert.
+          South of Tower
+>n
+You streak across the desert.
+
+Base of Tower
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+              Base of Tower
+>unlock padlock with key
+You slip the key into the padlock. It unlocks with a smart little snap.
+
+[Your score just went up by 1 point. The total is now 91 out of 100.]
+
+>remove padlock
+You take the padlock off the box.
+
+The roadrunner hops to your side.
+
+>open box
+You swing open the lid of the box, revealing a control panel inside.
+
+>drop padlock
+Dropped.
+
+The roadrunner scampers around your feet.
+
+>open cage
+You open the birdcage.
+
+>take bag
+You take the bag of crumbs out of the birdcage.
+
+The roadrunner scratches impatiently on the ground.
+
+>sw
+You zoom over the landscape.
+
+Southwest of Tower
+
+A paved road leads northeast towards the tower, and southwest into the desert. There’s also a dirt trail bearing north.
+             Southwest of Tower
+>sw
+The desert streaks past.
+
+Paved Road
+
+The tower is a faint outline on the northeast horizon. The paved road leading from it continues southwest, into the desert.
+                  Paved Road
+>sw
+The ground blurs beneath your feet.
+
+Crossroads
+
+A paved road bears off in a straight northeast/southwest line. Another road bends southeast, and a dirt trail peters off to the northwest.
+          Crossroads
+>sw
+You streak across the desert.
+
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+          Outside Blockhouse
+>save
+Save to file: 
+> save_261212_03.sav
+[Saving to save_261212_03.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>drop bag
+You put down the bag of crumbs.
+
+>wait
+Time passes.
+
+The roadrunner races into view.
+
+The bird spies the paper bag and begins to peck at the crumbs in the bag.
+
+A loudspeaker crackles to life. "Minus five minutes. Personnel, prepare to assume safe positions."
+
+A distant glare lights the desert! You watch as a rocket flare streaks upward, curves in a graceful arc and fades.
+
+>n
+You zoom over the landscape.
+
+Desert
+
+Gray, empty desert stretches away on either side of a road that leads southeast.
+                  Desert
+>ne
+The desert streaks past.
+
+West of Tower
+
+A tall framework of steel has been erected here, cousin to the larger tower visible not far to the east. Suspended within the frame is an enormous metal barrel, at least twenty feet long and ten wide, with rounded end caps. It looks like a king-sized cold capsule.
+
+A dirt trail curves north and south.
+      West of Tower
+>e
+The ground blurs beneath your feet.
+
+Base of Tower
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+There’s a padlock here. Inside the padlock you see a steel key.
+             Base of Tower
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+Tower Landing
+
+The harsh light illuminating the tower sweeps away suddenly.
+             Tower Landing
+>u
+You tighten your grip on the ladder.
+
+Tower Platform
+
+A metal rail is all that stands between you and a hundred-foot drop.
+
+Miles of barren desert lie below, gray and still in the gathering dawn. Black roads radiate outward like the hands of a great clock.
+
+This narrow platform opens east into a metal shack. A ladder is sticking up over the platform’s edge.
+             Tower Platform
+>in
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling. You can see an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+The searchlight sweeps back onto the tower.
+              Shack
+>examine enclosure
+The enclosure is a central junction for the forest of cables connected to the sphere. An access panel on the side is closed.
+
+>unscrew panel with screwdriver
+You loosen the screws on the access panel. It falls off the enclosure and clatters to the floor.
+
+[Your score just went up by 3 points. The total is now 94 out of 100.]
+
+>save
+Save to file: 
+> save_261212_04.sav
+[Saving to save_261212_04.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>examine cardboard
+The slip of cardboard seems to have been used as a bookmark. A stanza of poetry is typed on the side you can see.
+
+>turn over cardboard
+You’d have to be holding the slip of cardboard to do that.
+
+>take cardboard
+Taken.
+
+>turn over cardboard
+You turn the slip of cardboard over in your hands.
+
+>read cardboard
+The slip of cardboard seems to have been used as a bookmark. A stanza of poetry is typed on one side. The other side is covered with some kind of diagram.
+
+>examine diagram
+The diagram is a meaningless network of intersecting lines. The legend "RD=DET BL=INF ST=POS WH=GND" is scribbled across the bottom.
+
+>examine enclosure
+The enclosure is a central junction for the forest of cables connected to the sphere. An access panel on the side is open, exposing a dark interior.
+
+>examine panel
+You see nothing unusual about the access panel.
+
+>look in panel
+The access panel’s interior is dark.
+
+>save 
+Save to file: 
+> save_261212_05.sav
+[Saving to save_261212_05.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>pull chain
+You pull the chain, and the bulb begins to glow.
+
+>look in panel
+The access panel’s interior is neatly packed with colored wires. Prominent among them are a red wire, a blue wire, a striped wire and a white wire.
+
+All at once the sphere disappears in a flash of startling brilliance! You jam your hands over your eyes in the awful glare; never see the fireball closing in at many times the speed of sound; and never feel the stellar heat that annihilates much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 94 points out of 100, in 530 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_05.sav
+[Restoring from save_261212_05.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a book and a burial shroud here.
+Shack
+>pull chain
+You pull the chain, and the bulb begins to glow.
+
+>unscrew panel with screwdriver
+It’s already open.
+
+All at once the sphere disappears in a flash of startling brilliance! You jam your hands over your eyes in the awful glare; never see the fireball closing in at many times the speed of sound; and never feel the stellar heat that annihilates much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 94 points out of 100, in 530 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_02.sav
+
+[RESTORE completed.]
+                                                                                
+Assembly Room
+
+Whoever used this room was paranoid about dirt. The floor is swept spotless, and the edges of both windows are carefully sealed with tape. An open front door leads east, and there’s an open closet door in the north wall. Other exits lead south and west.
+
+The roadrunner watches every move you make.
+
+A workbench covered with loose sheets of brown paper runs along the north wall. You see bits of wire and other debris scattered across the paper.
+Assembly Room
+>take screwdriver
+You’re already holding the screwdriver.
+
+>s
+Southeast Room
+
+Something about this room gives you the impression that it was hastily vacated. The front door in the east wall is closed. Other exits lead north and west.
+
+The roadrunner struts to your side.
+             Southeast Room
+>w
+Kitchen
+
+Disconnected stove pipes and an open cupboard with a steak knife in it are the only evidence of this room’s identity. A closed outer door in the west wall leads out to a hallway. Other exits lead north and east.
+
+The roadrunner reappears.
+              Kitchen
+>take knife
+You take the steak knife out of the cupboard.
+
+[Your score just went up by 1 point. The total is now 82 out of 100.]
+
+>put knife in pocket
+You put the steak knife in your pocket.
+
+The roadrunner scoots between your legs.
+
+>open outer door
+You open the outer door.
+
+>w
+Hallway
+
+This short hallway opens outdoors to the north and south. An open outer door leads east into a kitchen. Turning west, you see a stairway descending into darkness.
+
+The roadrunner prances to your side.
+       Hallway
+>n
+Back Yard
+
+This patch of dust lies within the elbow of the ranch house, and is enclosed by a stone wall to the north and west.
+
+An open hallway leads south, into the house. There’s also a closed screen door to the east, and a closed iron gate in the northwest corner of the stone wall.
+
+The roadrunner reappears at your side.
+       Back Yard
+>open iron gate
+You open the iron gate.
+
+>out
+Northwest of Ranch
+
+The roadrunner reappears at your side.
+         Northwest of Ranch
+>e
+The desert streaks past.
+
+Northeast of Ranch
+                  Northeast of Ranch
+>e
+The ground blurs beneath your feet.
+
+North of Reservoir
+
+You’re resting at the north side of a big cement reservoir. Dusty paths curve west and southwest around a ranch house, and a trail leads southeast to the base of a windmill.
+                  North of Reservoir
+>put bag in cage
+You put the bag of crumbs into the birdcage.
+
+>close cage
+You close the birdcage.
+
+The roadrunner reappears at your side.
+
+The bird spies the paper bag inside the birdcage, and blinks at it hungrily.
+
+>drop cage
+You put down the birdcage.
+
+>drop walkie
+[the walkie-talkie]
+
+Dropped.
+
+The roadrunner is eyeing you with interest.
+
+>turn lantern on
+Click. The lantern emits a warm, yellow beam.
+
+>se
+You streak across the desert.
+
+Under the Windmill
+
+A squat wooden windmill rises overhead, its dark timbers tapering up to a square landing that overlooks the east side of an adjacent reservoir.
+
+The bottom rungs of a ladder are just within reach.
+
+The lantern’s light is getting dimmer.
+                  Under the Windmill
+>u
+The ladder squeaks and complains as you ascend.
+
+Windmill
+
+You’re on a square landing near the top of the windmill. The rotting planks underfoot creak ominously as you stand on them.
+
+A rickety ladder leads downward.
+
+Somebody has left a nice pair of binoculars at the landing’s edge.
+
+The landing creaks under your weight. It isn’t in very good shape.
+                  Windmill
+>take binoculars
+A loud, plaintive creak makes you draw your hand back in alarm. You hold your breath as the landing sways uncertainly for a moment, back and forth. Then all is still.
+
+Slowly, carefully, you stretch your arm towards the pair of binoculars...
+
+Crack! The landing tips wildly under your feet. You manage a brief, hysterical shriek...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+... and your mouth fills with water.
+
+Reservoir
+
+You’re treading water in a big cement reservoir, too deep for your feet to touch bottom.
+        Reservoir
+>d
+[holding your breath first]
+
+You sink below the surface.
+
+Underwater
+
+Suspended particles of muck swirl in the beam of the lantern. It’s impossible to see more than a few feet.
+
+You see a pair of binoculars, a lantern (providing light) and a screwdriver here.
+         Underwater
+>take all
+The pair of binoculars: Taken.
+
+[Your score just went up by 1 point. The total is now 83 out of 100.]
+The lantern: Taken.
+The screwdriver: Taken.
+
+>turn lantern off
+You turn off the lantern’s switch.
+
+It’s completely dark.
+
+You can’t hold your breath much longer.
+          Darkness
+>u
+You rise to the surface, gasping for air.
+
+Reservoir
+        Reservoir
+>s
+You climb out of the reservoir.
+
+Edge of Reservoir
+
+You’re on the edge of a big concrete reservoir, filled with dark water. A short flight of steps leads down to the ground.
+         Edge of Reservoir
+>d
+You descend the stairway.
+
+South of Reservoir
+
+You’re near the south side of a big cement reservoir. Dusty paths lead west and northwest around a ranch house. Another curves northeast, to the base of a windmill.
+
+A stairway climbs up to the reservoir’s edge.
+
+The roadrunner hops to your side.
+                 South of Reservoir
+>ne
+You zoom over the landscape.
+
+Under the Windmill
+
+A squat wooden windmill rises overhead, its dark timbers tapering up to a broken landing that’s tilted over the east side of an adjacent reservoir.
+
+The bottom rungs of a ladder are just within reach.
+                  Under the Windmill
+>nw
+The desert streaks past.
+
+North of Reservoir
+
+You see a walkie-talkie and a birdcage here. Inside the birdcage you see a bag of crumbs.
+                  North of Reservoir
+>wear binoculars
+You put on the pair of binoculars.
+
+>drop lantern
+You drop the lantern.
+
+The roadrunner races to your side.
+
+>take cage
+You take the birdcage.
+
+>take walkie
+[the walkie-talkie]
+
+Taken.
+
+The roadrunner scampers around your feet.
+
+>w
+The ground blurs beneath your feet.
+
+Northeast of Ranch
+                  Northeast of Ranch
+>w
+You streak across the desert.
+
+Northwest of Ranch
+                  Northwest of Ranch
+>sw
+You zoom over the landscape.
+
+Desert
+
+The desert around you is flat and empty. Only the distant tower relieves the monotony of the landscape.
+                  Desert
+>w
+The desert streaks past.
+
+Paved Road
+
+A paved road, straight and level, bears in a north/south line across the desert.
+      Paved Road
+>s
+The ground blurs beneath your feet.
+
+Paved Road
+
+A paved road bears north and south across the desert. Another road bends northwest, and a dirt trail wanders off to the southeast.
+          Paved Road
+>s
+You streak across the desert.
+
+You run for cover at the sight of people nearby.
+
+Behind the Shed
+
+You’re hiding behind a small storage shed.
+
+Peeking around the corner, you see a large earth-covered shelter immediately to the northeast. Several jeeps, manned by nervous GIs, are parked around the shelter’s open entrance.
+
+Muted voices and crackling radios can be heard inside the shelter.
+          Behind the Shed
+>examine bunker with binoculars
+You focus the binoculars on the shelter.
+
+The inside of the shelter is only about twenty feet square. Every inch is crowded with technicians, tending racks filled with electrical equipment.
+
+One technician is hunched over a stool, clutching a microphone. The tension in his grasp is reflected on every face.
+
+As your eyes take in the maze of equipment, you notice a long wooden box, similar to the one you saw under the tower. A steel key is visible in its open padlock.
+
+[Your score just went up by 3 points. The total is now 86 out of 100.]
+
+>look
+Behind the Shed
+
+You’re hiding behind a small storage shed.
+
+Peeking around the corner, you see a large earth-covered shelter immediately to the northeast. Several jeeps, manned by nervous GIs, are parked around the shelter’s open entrance.
+
+Muted voices and crackling radios can be heard inside the shelter.
+
+The roadrunner struts to your side.
+
+>ask roadrunner to get steel key
+The roadrunner nods brightly.
+
+You hold your breath as a gray torpedo scoots under the jeeps and disappears into the shelter. The busy technicians fail to notice the fearless creature plucking the key from its padlock.
+
+Triumphantly, the roadrunner prances back to your side and deposits the key at your feet.
+
+[Your score just went up by 3 points. The total is now 89 out of 100.]
+
+>take key
+Taken.
+
+[Your score just went up by 1 point. The total is now 90 out of 100.]
+
+>n
+You zoom over the landscape.
+
+Paved Road
+               Paved Road
+>n
+The desert streaks past.
+
+Paved Road
+          Paved Road
+>n
+The ground blurs beneath your feet.
+
+South of Tower
+
+A paved road bears north towards the tower, and south into the desert.
+          South of Tower
+>n
+You streak across the desert.
+
+Base of Tower
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+              Base of Tower
+>unlock padlock with key
+You slip the key into the padlock. It unlocks with a smart little snap.
+
+[Your score just went up by 1 point. The total is now 91 out of 100.]
+
+>remove padlock
+You take the padlock off the box.
+
+The roadrunner prances into view.
+
+>open box
+You swing open the lid of the box, revealing a control panel inside.
+
+>drop padlock
+Dropped.
+
+The roadrunner scratches impatiently on the ground.
+
+>turn walkie on
+[the walkie-talkie]
+
+You turn on the rocker switch.
+
+Faint strains of music swim in and out of static.
+
+>open circuit breaker
+You lift the handle of the circuit breaker.
+
+The roadrunner looks up at you inquisitively.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the informer line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+>close circuit breaker
+You close the handle of the circuit breaker.
+
+"Hold on, Able. X just woke up again."
+
+A sigh of relief. "Sounds like a wet line somewhere."
+
+"The kid’s keepin’ an eye on it, Pittsburg. If it dies again before the sequencer takes over, we’re gonna have to scrub."
+
+"Roger, Baker. Lotta crossed fingers up here."
+
+[Your score just went up by 1 point. The total is now 92 out of 100.]
+
+"Zero minus six minutes."
+
+>open cage
+You open the birdcage.
+
+The roadrunner emits a brief squawk.
+
+>take bag
+You take the bag of crumbs out of the birdcage.
+
+The talkie mutters, "It’ll never work."
+
+>sw
+You zoom over the landscape.
+
+Southwest of Tower
+
+A paved road leads northeast towards the tower, and southwest into the desert. There’s also a dirt trail bearing north.
+             Southwest of Tower
+>sw
+The desert streaks past.
+
+Paved Road
+
+The tower is a faint outline on the northeast horizon. The paved road leading from it continues southwest, into the desert.
+
+"Zero minus five minutes. Personnel, prepare to assume safe positions."
+
+The walkie-talkie emits a short blast of distortion. It sounded like a siren.
+
+A distant glare lights the desert! You watch as a rocket flare streaks upward, curves in a graceful arc and fades.
+                  Paved Road
+>sw
+The ground blurs beneath your feet.
+
+Crossroads
+
+A paved road bears off in a straight northeast/southwest line. Another road bends southeast, and a dirt trail peters off to the northwest.
+          Crossroads
+>sw
+You streak across the desert.
+
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+The talkie buzzes. "Baker, can you get medic on a secure line?"
+          Outside Blockhouse
+>drop bag
+You put down the bag of crumbs.
+
+>wait
+Time passes.
+
+The roadrunner hops into view.
+
+The bird spies the paper bag and begins to peck at the crumbs in the bag.
+
+"Zero minus four minutes."
+
+>n
+You zoom over the landscape.
+
+Desert
+
+Gray, empty desert stretches away on either side of a road that leads southeast.
+                  Desert
+>ne
+The desert streaks past.
+
+West of Tower
+
+A tall framework of steel has been erected here, cousin to the larger tower visible not far to the east. Suspended within the frame is an enormous metal barrel, at least twenty feet long and ten wide, with rounded end caps. It looks like a king-sized cold capsule.
+
+A dirt trail curves north and south.
+
+You wince as the music’s pitch wavers uncertainly.
+      West of Tower
+>e
+The ground blurs beneath your feet.
+
+Base of Tower
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+There’s a padlock here. Inside the padlock you see a steel key.
+             Base of Tower
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+"Zero minus three minutes."
+
+Tower Landing
+
+A commotion of noise erupts from the walkie-talkie. It sounds like a barking dog.
+
+"Pittsburg to all units." The voice is urgent.
+
+"Baker. What’s on, Pittsburg?"
+
+"Stand by, Baker. Some kinda trouble outside."
+
+"Baker, are we holding?"
+
+"Negative, Able. No hold. Pittsburg, get a line on that disturbance and report on the double."
+
+"Will do. Pittsburg."
+
+The harsh light illuminating the tower sweeps away suddenly.
+             Tower Landing
+>
+[What?]
+
+>u
+You tighten your grip on the ladder.
+
+Tower Platform
+
+A metal rail is all that stands between you and a hundred-foot drop.
+
+Miles of barren desert lie below, gray and still in the gathering dawn. Black roads radiate outward like the hands of a great clock.
+
+This narrow platform opens east into a metal shack. A ladder is sticking up over the platform’s edge.
+
+The barking on the walkie-talkie continues for a few moments, then dies away.
+
+"Who’s takin’ care of the WACS in Fubar, Baker?" (General laughter.)
+             Tower Platform
+>in
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling. You can see an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+"Pittsburg to Baker. Just some buzzard raisin’ hell with the dog. I chased it away."
+
+A nervous chortle. "Roger, Pittsburg. Stand by."
+
+The searchlight sweeps back onto the tower.
+
+"Ninety seconds to auto-sequencer. Mark."
+              Shack
+>save
+Save to file: 
+> save_261212_06.sav
+[Saving to save_261212_06.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>pull chain
+You pull the chain, and the bulb begins to glow.
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+>unscrew panel with screwdriver
+You loosen the screws on the access panel. It falls off the enclosure and clatters to the floor.
+
+[Your score just went up by 3 points. The total is now 95 out of 100.]
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>take cardboard
+You take the slip of cardboard.
+
+"Forty-five seconds to auto-sequencer."
+
+>read diagram
+The diagram is a meaningless network of intersecting lines. The legend "RD=DET BL=INF ST=POS WH=GND" is scribbled across the bottom.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>cut blue wire with knife
+[taking the steak knife out of your pocket first]
+
+You slide the blade of the steak knife under the blue wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift in from outside. You crawl over to the exit, peek around the corner and scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you leap out of the shack and scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 95 points out of 100, in 526 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_06.sav
+[Restoring from save_261212_06.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>pull chain
+You pull the chain, and the bulb begins to glow.
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+>unscrew panel with screwdriver
+You loosen the screws on the access panel. It falls off the enclosure and clatters to the floor.
+
+[Your score just went up by 3 points. The total is now 95 out of 100.]
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>look inside panel
+The access panel’s interior is neatly packed with colored wires. Prominent among them are a red wire, a blue wire, a striped wire and a white wire.
+
+"Forty-five seconds to auto-sequencer."
+
+>save
+Save to file: 
+> save_261212_07.sav
+[Saving to save_261212_07.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>cut blue wire with knife
+[taking the steak knife out of your pocket first]
+
+You slide the blade of the steak knife under the blue wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift in from outside. You crawl over to the exit, peek around the corner and scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you leap out of the shack and scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 95 points out of 100, in 525 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>pull chain
+You pull the chain, and the bulb goes out.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>unscrew panel with screwdriver
+It’s already open.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+>cut red wire with knife
+[taking the steak knife out of your pocket first]
+
+You can’t see anything in the enclosure. It’s too dark.
+
+"Zero minus forty-five seconds. Commence auto-sequence."
+
+"We copy, Baker. Sequencer affirmative. Good luck."
+
+>restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>unscrew panel with screwdriver
+It’s already open.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>cut red wire with knife
+[taking the steak knife out of your pocket first]
+
+You slide the blade of the steak knife under the red wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift in from outside. You crawl over to the exit, peek around the corner and scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you leap out of the shack and scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 95 points out of 100, in 526 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>take cardboard
+Taken.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>read diagram
+The diagram is a meaningless network of intersecting lines. The legend "RD=DET BL=INF ST=POS WH=GND" is scribbled across the bottom.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+>cut red wire with knife
+[taking the steak knife out of your pocket first]
+
+You slide the blade of the steak knife under the red wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift in from outside. You crawl over to the exit, peek around the corner and scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you leap out of the shack and scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 95 points out of 100, in 527 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>look
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>examine light
+It’s an ordinary 60-watt bulb, with a chain to turn it on and off. Its sullen glow fills the shadows cast by the harsh light outside.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+>restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>cut white wire with knife
+[taking the steak knife out of your pocket first]
+
+You slide the blade of the steak knife under the white wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift in from outside. You crawl over to the exit, peek around the corner and scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you leap out of the shack and scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 95 points out of 100, in 525 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_261212_07.sav
+[Restoring from save_261212_07.sav]
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dim light bulb hangs from the ceiling, filling the shadows with a sullen glow; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+Shack
+>take cardboard
+Taken.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>read diagram
+The diagram is a meaningless network of intersecting lines. The legend "RD=DET BL=INF ST=POS WH=GND" is scribbled across the bottom.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+>cut blue wire with knife
+[taking the steak knife out of your pocket first]
+
+[Your score just went up by 5 points. The total is now 100 out of 100.]
+
+You slide the blade of the steak knife under the blue wire and pull back on it as hard as you can. The thick insulation cracks under the strain, stretches, frays and splits...
+
+Snap! A shower of sparks erupts from the enclosure. You lose your balance and fall backwards to the floor.
+
+"X-unit just went out again," shouts a voice.
+
+"Which line is it, Baker?"
+
+"Kid’s board says it’s the informer. The others look okay. We’re lettin’ it go, Able. The sequencer’s running."
+
+The walkie-talkie hisses quietly.
+
+"Congratulations."
+
+You turn, but see no one.
+
+"Zero minus thirty seconds," crackles the walkie-talkie.
+
+"You should be proud of yourself." Where is that voice coming from? "This gadget would’ve blown New Mexico right off the map if you hadn’t stopped it. Imagine the embarrassment."
+
+A burst of static. "Minus fifteen seconds."
+
+The space around you articulates. It’s not as scary the second time.
+
+"Of course, there’s the problem of causality," continues the voice. "If Harry doesn’t get his A-bomb, the future that created you cannot occur. And you can’t sabotage the test if you’re never born, can you?"
+
+The walkie-talkie is fading away. "Minus ten seconds. Nine, eight, seven."
+
+The voice chuckles amiably. "Not to worry, though. Nature doesn’t know the word ’paradox.’ Gotta bleed off that quantum steam somehow. Why, I wouldn’t be surprised to see a good-sized bang every time they shoot off one of these gizmos. Just enough fireworks to keep the historians happy."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Palace Gate
+
+A tide of perambulators surges north along the crowded Broad Walk. Shaded glades stretch away to the northeast, and a hint of color marks the western edge of the Flower Walk.
+     Palace Gate                                         ’Twere better Charity                   To leave me in the Atom’s Tomb -        Merry, and Nought, and gay, and numb -  Than this smart Misery.                                                                             -- Emily Dickinson                                         
+>score
+[Your score is 100 points out of 100, in 527 moves. This gives you the rank of Tourist.]
+
+>save
+Save to file: 
+> save_261212_08.sav
+[Saving to save_261212_08.sav]
+
+[SAVE completed.]
+                                                                                Palace Gate
+>quit
+[Your score is 100 points out of 100, in 527 moves. This gives you the rank of Tourist.]
+
+Are you sure you want to leave the story now?
+
+[Please type YES or NO.] >yes
+

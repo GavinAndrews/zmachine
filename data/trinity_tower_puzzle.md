@@ -84,10 +84,29 @@ Ways to lose the crumbs:
 5. Climb **only once you've seen "sweeps away suddenly"**. In the tested route it appears
    as you make the first `u`, so `u`, `u`, `in`. You reach the Shack with `G9C = 2`.
 
-The full tested route is in `gameplay/trinity/route_260718_02_to_shack.txt`, starting from
+The full tested route is in `gameplay/trinity/route_260718_02_to_end.txt`, starting from
 **`save_260718_02.sav`** (Base of Tower, 71 points, tick 4, full bag). It reaches the Shack
-at tick 26 and gets 94 points after `unscrew panel with screwdriver`. Edit its
-`set walkie to NN` line to match the number the jeep's dial shows (it's random each game).
+at tick 27 and finishes the game with 100 points. Edit two lines: `set walkie to NN`
+(the number on the jeep's dial) and `cut XX wire with knife` (see the ending below).
+Both are random each game.
+
+## The ending (tested, 100/100)
+
+1. **At Base of Tower, before the crumbs trick:** `turn walkie on` (tuned to the jeep's
+   dial), `open circuit breaker`, then `close circuit breaker` on the next turn (+1). While
+   it's open the radio crew names the faulty line: *"Ask the kid if he reconnected the
+   **informer** line..."*. It's one of positive, ground, informer or detonator, chosen at
+   random (global `GE0`, set in `0x1DF34`). **If the walkie is off you hear nothing,
+   `GE0` stays 0, and the ending can't be won.** None of the saves made before
+   2026-12-12 has it set.
+2. **In the Shack:** `turn on bulb` (the enclosure is dark otherwise; no lantern needed),
+   `unscrew panel with screwdriver` (+3), `take cardboard`, `read diagram`. The legend maps
+   the lines to wire colours, e.g. `"RD=DET BL=INF ST=POS WH=GND"`. It's random per game
+   (`G52`).
+3. **Wait for "Zero minus one minute"** (tick 29), then `cut <colour> wire with knife` for
+   the named line (+5, the ending; routine `0x3683C`). Cutting before tick 29, or cutting
+   the wrong wire, ends in the explosion.
+
 
 ## Other hazards nearby
 
@@ -99,8 +118,8 @@ at tick 26 and gets 94 points after `unscrew panel with screwdriver`. Edit its
   you're present. Breaking the searchlight (`throw ... at searchlight`) also always kills
   you. Details are in `data/trinity_dog_puzzle.md`.
 - **Circuit breaker** (in the box at Base of Tower): leaving it open is fatal on the next
-  turn. `open circuit breaker` then `close circuit breaker` straight away is harmless,
-  but gave no points when tested.
+  turn. Open it and close it again on the very next turn; it's required for the ending
+  (see below).
 - **The Shack's white east door** slams shut ("Bang!") the first time you try to leave by
   it, and never reopens. That only cuts off the Islet route. Coming back in from the
   Platform (`in`) always works.

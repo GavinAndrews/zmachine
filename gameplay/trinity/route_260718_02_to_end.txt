@@ -74,6 +74,9 @@ unlock padlock with key
 remove padlock
 open box
 drop padlock
+turn walkie on
+open circuit breaker
+close circuit breaker
 open cage
 take bag
 sw
@@ -88,5 +91,10 @@ e
 u
 u
 in
-examine enclosure
+turn on bulb
 unscrew panel with screwdriver
+take cardboard
+read diagram
+wait
+wait
+cut XX wire with knife
