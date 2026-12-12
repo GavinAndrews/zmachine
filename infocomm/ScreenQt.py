@@ -6,6 +6,7 @@ lives in ScreenGrid; this file only handles Qt input/output and the event loop.
 """
 
 import sys
+import time
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QScrollArea, QSplitter,
     QVBoxLayout, QHBoxLayout, QTextEdit, QPlainTextEdit, QListWidget,
@@ -18,6 +19,9 @@ from PySide6.QtGui   import QFont, QFontMetrics, QPainter, QColor
 
 from ScreenBase import ScreenBase
 from ScreenGrid import ScreenGrid, ROWS, COLS, STYLE_REVERSE, STYLE_BOLD, STYLE_EMPHASIS, format_status_bar
+
+# How long the run loop executes instructions before yielding to the Qt event loop.
+_SLICE_SECONDS = 0.015
 
 
 # ---------------------------------------------------------------------------
@@ -64,6 +68,9 @@ class TerminalWidget(QWidget):
         self._input_buffer = ""
         self._input_max    = COLS
         self._char_mode    = False
+        # Keys typed while the game is busy (no read pending), '\r' marking
+        # Enter.  Fed into the next read instead of being dropped.
+        self._type_ahead   = ""
 
         # Callbacks → ZMachineScreen
         self.on_line_entered = None
@@ -120,25 +127,63 @@ class TerminalWidget(QWidget):
     # -- input ------------------------------------------------------------
 
     def start_line_input(self, max_chars=COLS):
-        self._input_mode   = True
         self._input_buffer = ""
         self._input_max    = max_chars
         self._cursor_phase = True
         self.setFocus()
+        if '\r' in self._type_ahead:
+            # A whole line was typed ahead: echo it and submit it straight away.
+            line, self._type_ahead = self._type_ahead.split('\r', 1)
+            line = line[:max_chars - 1]
+            self._sg.print_str(line + '\n')
+            self.update()
+            if self.on_line_entered:
+                self.on_line_entered(line)
+            return
+        self._input_mode = True
+        if self._type_ahead:
+            # A partial line: carry it into this prompt, ready to edit.
+            self._input_buffer = self._type_ahead[:max_chars - 1]
+            self._type_ahead   = ""
+            self._sg.print_str(self._input_buffer)
         self.update()
 
     def start_char_input(self):
-        self._char_mode    = True
         self._cursor_phase = True
         self.setFocus()
+        if self._type_ahead:
+            ch, self._type_ahead = self._type_ahead[0], self._type_ahead[1:]
+            self.update()
+            if self.on_char_entered:
+                self.on_char_entered(ch)
+            return
+        self._char_mode = True
         self.update()
+
+    def _key_type_ahead(self, event):
+        """Buffer a key pressed while no read is pending.  Returns False if not handled."""
+        if event.modifiers() & (Qt.KeyboardModifier.ControlModifier | Qt.KeyboardModifier.AltModifier
+                                | Qt.KeyboardModifier.MetaModifier):
+            return False   # leave shortcuts (e.g. menus) alone
+        key  = event.key()
+        text = event.text()
+        if key in (Qt.Key.Key_Return, Qt.Key.Key_Enter):
+            self._type_ahead += '\r'
+        elif key == Qt.Key.Key_Backspace:
+            if self._type_ahead and not self._type_ahead.endswith('\r'):
+                self._type_ahead = self._type_ahead[:-1]
+        elif text and text.isprintable():
+            self._type_ahead += text
+        else:
+            return False
+        return True
 
     def keyPressEvent(self, event):
         if self._input_mode:
             self._key_line(event)
         elif self._char_mode:
             self._key_char(event)
-        else:
+        elif not self._key_type_ahead(event):
             super().keyPressEvent(event)
 
     def _key_line(self, event):
@@ -1035,10 +1080,9 @@ class ZMachineScreen(ScreenBase):
         self._bind_debug_windows()
         self._running  = True
 
-        def _step():
+        def _run_one():
+            """Execute one instruction.  Returns False once the run should stop."""
             nonlocal processor
-            if not self._running:
-                return
             try:
                 processor.next_instruction()
             except _UndoPerformed:
@@ -1056,19 +1100,34 @@ class ZMachineScreen(ScreenBase):
             except SystemExit:
                 self._running = False
                 self.app.quit()
-                return
+                return False
             except KeyboardInterrupt:
                 self._running = False
                 self.app.quit()
-                return
+                return False
             except Exception:
                 import traceback
                 traceback.print_exc()
                 self._running = False
                 self.app.quit()
+                return False
+            return True
+
+        def _step():
+            # Run instructions for up to _SLICE_SECONDS, then yield to the event
+            # loop so the window repaints and stays responsive.  (One instruction
+            # per timer tick managed only ~600-800 a second: fine for Infocom
+            # games, ~500-1,000 instructions a turn, but ~18s a turn for Inform
+            # games such as Adventure at ~14,000.)  Reads wait for input inside
+            # read_line/read_char, which pump events themselves.
+            if not self._running:
                 return
+            deadline = time.perf_counter() + _SLICE_SECONDS
+            while self._running and _run_one():
+                if time.perf_counter() >= deadline:
+                    break
             if self._running:
-                QTimer.singleShot(1, _step)
+                QTimer.singleShot(0, _step)
 
         QTimer.singleShot(10, _step)
         try:
