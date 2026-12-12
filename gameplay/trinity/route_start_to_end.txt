@@ -1,0 +1,567 @@
+n
+buy bag
+take bag and change
+feed birds
+take ruby
+se
+examine sundial
+unscrew gnomon
+take gnomon
+s
+se
+take ball
+nw
+n
+examine toy boats
+take paper bird
+unfold bird
+read bird
+read watch
+nw
+push pram e
+push pram e
+look
+throw ball at umbrella
+take umbrella
+push pram s
+read sign
+open pram
+enter pram
+open umbrella
+take all
+e
+look
+enter door
+i
+n
+e
+e
+sw
+ne
+nw
+take log
+take splinter
+se
+sw
+e
+n
+u
+take axe
+d
+s
+d
+e
+nw
+n
+u
+u
+screw gnomon into sundial
+d
+d
+s
+sw
+e
+s
+u
+s
+d
+n
+u
+n
+d
+n
+u
+s
+d
+e
+nw
+n
+i
+drop all
+take umbrella
+take splinter
+w
+e
+w
+w
+u
+n
+n
+take bones
+take skeleton key
+s
+put key in hole
+turn key
+d
+throw umbrella at icile
+throw umbrella at icicle
+take all
+e
+e
+e
+u
+u
+d
+d
+e
+ne
+d
+put icicle on lump
+take lump
+u
+sw
+w
+drop lump
+drop umbrella
+u
+u
+raise lever
+move ring to 3
+lower lever
+d
+d
+i
+w
+w
+u
+n
+n
+enter door
+take all
+w
+take walkie
+examine walkie
+examine numbered slider
+turn lantern on
+drop lantern
+w
+put splint in crevice
+put splinter in crevice
+take skink
+put skink in pocket
+look
+e
+take lantern
+e
+e
+s
+turn key
+d
+e
+e
+e
+turn lantern off
+drop lantern
+drop walkie
+u
+u
+raise lever
+turn ring to 2
+lower lever
+d
+d
+take lump
+take umbrella
+nw
+n
+enter dish
+wait
+enter dish
+s
+sw
+enter door
+examine moon
+take skink
+kill skink
+look
+wait
+burst bubble with umbrella
+score
+i
+put dead skink in pocket
+e
+e
+drop umbrella
+i
+u
+u
+raise lever
+turn ring to 4
+lower lever
+d
+d
+take walkie
+take axe
+ne
+w
+cut tree with axe
+push tree over chasm
+n
+enter door
+d
+open box
+toggle switch
+press toggle switch
+press red button
+s
+wait
+set slider to 103
+nw
+look
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+ask dolphin to get coconut
+take coconut
+se
+in
+u
+out
+enter door
+s
+ne
+e
+open front door
+e
+read book
+OPEN FRONT DOOR
+E
+READ BOOK
+read book
+E
+READ BOOK
+READ BOOK
+read book
+READ BOOK
+READ BOOK
+READ BOOK
+read book
+READ BOOK
+READ BOOK
+READ BOOK
+read book
+READ BOOK
+READ BOOK
+READ BOOK
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+e
+open back door
+e
+dig in refuse
+take garlic
+w
+read map
+i
+open coconut with axe
+i
+drop coconut
+cut coconut with axe
+take cracked coconut
+pour coconut milk into cauldron
+w
+se
+w
+put hand in hive
+put hand in hive
+sw
+nw
+e
+ne
+e
+put honey in cauldron
+put hand in cauldron
+put skink in cauldron
+take skink
+put skink in cauldron
+i
+drop garlic
+look
+take cage
+open cage
+w
+sw
+w
+se
+u
+u
+raise lever
+move ring to 5
+lower lever
+d
+d
+ne
+w
+ne
+e
+e
+e
+look
+enter door
+enter white door
+look
+d
+ne
+ne
+examine fissure
+take lemming
+i
+drop coconut
+take lemming
+put lemming in cage
+close cage
+look
+sw
+sw
+u
+enter door
+w
+w
+sw
+e
+sw
+i
+drop all
+take paper
+take umbrella
+u
+u
+raise lever
+move dial to 6
+move ring to 6
+lower lever
+d
+d
+i
+e
+e
+enter door
+open umbrella
+take all
+look
+wait
+look
+give umbrella to girl
+d
+take spade
+give paper to girl
+w
+enter bird
+enter door
+i
+w
+w
+w
+w
+n
+look
+open crypt with spade
+examine body
+take all
+exmine mouth
+look in mouth
+take coin
+i
+wear shroud
+drop spade
+i
+s
+e
+e
+u
+u
+raise lever
+move ring to 7
+lower lever
+d
+d
+take walkie
+take crumbs
+take cage
+i
+drop bandage
+examine red boot
+examine recess
+open recess
+examine green boot
+examine recess
+drop boots
+i
+take cage
+look
+i
+take green boot
+wear green boot
+take red boot
+wear red boot
+i
+look
+take lantern
+ne
+w
+ne
+e
+take garlic
+w
+drop lantern
+e
+take lantern
+take garlic
+put garlic in cauldron
+w
+wait
+e
+look in cauldron
+take emerald
+put emerald in green boot
+w
+take lantern
+sw
+w
+se
+i
+se
+wait
+wait
+enter dory
+give silver coin to oarsman
+s
+enter door
+take book
+drop shroud
+i
+take book
+drop lantern
+take book
+read book
+read book
+take cardboard
+read cardboard
+read poem
+read diagram
+drop book
+drop cardboard
+take lantern
+look
+take all
+drop cardboard
+w
+u
+d
+look
+d
+take ruby
+put ruby in red boot
+nw
+nw
+nw
+enter jeep
+examine dial
+raise antenna
+set walkie to 67
+exit jeep
+se
+se
+se
+se
+se
+e
+s
+u
+open right door
+enter right door
+n
+close door
+turn lantern on
+open cage
+open door
+turn lantern off
+s
+move paper
+take screwdriver
+take screwdriver
+s
+w
+take knife
+put knife in pocket
+open outer door
+w
+n
+open iron gate
+out
+e
+e
+put bag in cage
+close cage
+drop cage
+drop walkie
+turn lantern on
+se
+u
+take binoculars
+d
+take all
+turn lantern off
+u
+s
+d
+ne
+nw
+wear binoculars
+drop lantern
+take cage
+take walkie
+w
+w
+sw
+w
+s
+s
+examine bunker with binoculars
+look
+ask roadrunner to get steel key
+take key
+n
+n
+n
+n
+unlock padlock with key
+remove padlock
+open box
+drop padlock
+turn walkie on
+open circuit breaker
+close circuit breaker
+open cage
+take bag
+sw
+sw
+sw
+sw
+drop bag
+wait
+n
+ne
+e
+u
+u
+in
+pull chain
+unscrew panel with screwdriver
+look inside panel
+take cardboard
+read diagram
+cut blue wire with knife
+score
