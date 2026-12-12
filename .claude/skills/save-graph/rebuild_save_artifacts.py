@@ -185,9 +185,12 @@ def parse_transcript(path):
             if not uses_tags:
                 cmd_text = line[1:].strip()
                 if cmd_text and idx > 0:
-                    prev = lines[idx - 1].rstrip('\n')
-                    if prev.strip() and FOOTER_RE.match(prev) and not prev.lstrip().startswith('>'):
-                        set_loc(prev.strip())
+                    # The footer can have other screen text (an epigraph,
+                    # say) glued on after a run of spaces: keep only the
+                    # part before it.
+                    prev = re.split(r'\s{3,}', lines[idx - 1].strip())[0]
+                    if prev and FOOTER_RE.match(prev) and not prev.startswith('>'):
+                        set_loc(prev)
             process_input(line[1:], lineno)
         else:
             process_output(line, lineno)

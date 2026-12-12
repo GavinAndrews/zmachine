@@ -1153,7 +1153,7 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 | `save_261212_05.sav` | transcript_261212_01.txt | 771 | Shack | 567 | Yes |
 | `save_261212_06.sav` | transcript_261212_01.txt | 1430 | Shack | 560 | Yes |
 | `save_261212_07.sav` | transcript_261212_01.txt | 1557 | Shack | 563 | Yes |
-| `save_261212_08.sav` | transcript_261212_01.txt | 2015 | Shack | 567 | Yes |
+| `save_261212_08.sav` | transcript_261212_01.txt | 2015 | Palace Gate | 567 | Yes |
 
 ### `wt1.sav`
 
@@ -37611,7 +37611,7 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 
 ### `save_261212_08.sav`
 
-567 commands, ending at **Shack** (transcript_261212_01.txt:2015):
+567 commands, ending at **Palace Gate** (transcript_261212_01.txt:2015):
 
 1. n
 2. buy bag
