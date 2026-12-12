@@ -90,6 +90,15 @@ at tick 27 and finishes the game with 100 points. Edit two lines: `set walkie to
 (the number on the jeep's dial) and `cut XX wire with knife` (see the ending below).
 Both are random each game.
 
+The whole game, from the first command to the win, is in
+`gameplay/trinity/route_start_to_end.txt`: 567 commands, without the dead ends and
+abandoned restores. It's the 2026-12-12 winning game (`save_261212_08.sav`, 100/100), built
+from the transcripts by the save-graph script. It holds that game's random values, the dial
+on line 473 (`set walkie to 67`) and the wire on line 566 (`cut blue wire with knife`).
+In any other game, change those two lines. A replay on seed 1 reached the Shack in time.
+With the values unchanged it died on 91 points: the dial there read 71, and the legend
+gave blue as the ground line.
+
 ## The ending (tested, 100/100)
 
 1. **At Base of Tower, before the crumbs trick:** `turn walkie on` (tuned to the jeep's
