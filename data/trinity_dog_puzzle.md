@@ -2,7 +2,21 @@
 
 Derived from disassembly of TRINITY.DAT (TRINITY.txt).
 
-## TL;DR — does subduing the dog open the route around the blockhouse?
+## TL;DR — this whole encounter is a death trap, not a puzzle to solve
+
+**Every escalation path in this location — waking the dog, breaking the searchlight (dog present *or* already gone), and simply being caught standing at the Blockhouse when the world clock hits tick 27 — funnels into the same "surrounded by MPs" sequence, and that sequence is an unconditional kill**, not a capture/chase scare. Traced the chain all the way through:
+
+```
+0x3B6E0 ("surrounded by a dozen MPs") → 0x3B714 ("dragged off to meet... the Lieutenant...
+  obliterated by a multigigaton atomic blast, along with much of the state of New Mexico")
+  → 0x3B804 → 0x28C40 (Trinity's death handler — moves player to object #439 "The River")
+```
+
+`0x3B6E0` has no branch that avoids this — every caller of it (`0x1D4B8`, `0x21894`, `0x21F14`, `0x26914`, `0x26DA4`, `0x271D4`, `0x3B4E4`) reaches it unconditionally once invoked. So the only real "solution" here is **avoidance**: don't wake the dog, don't throw anything at the searchlight, and don't be standing in room #174 specifically when G99 reaches 27. See "Waking the Dog," "Breaking the Searchlight," and "Scripted Dog Recall" below for the corrected per-path detail (earlier drafts of this file incorrectly treated several of these as safe or as mere capture/chase).
+
+**Also: no score is attached to any of the dog/searchlight/recall escalation paths.** Trinity's score global is **G9A**, incremented only via the shared helper `0x146DC` ("`[Your score just went up by N points...]`"), called from exactly 28 addresses game-wide. None of them fall inside the dog handler (`0x214B0`–`0x21930`), the Blockhouse room handler (`0x26DA4`–`0x26EDx`), the searchlight/MP-capture/death chain (`0x3B224`–`0x3B824`), or the scripted recall (`0x1D390`–`0x1D590`). Waking the dog, breaking the light, and the recall event are all either flavor or death — zero points either way. There **is** a genuine 3-point roadrunner puzzle elsewhere (the steel-key trick, see below) — just not tied to any of these death-trap paths.
+
+## Does subduing the dog open the route around the blockhouse?
 
 **No — not causally.** The `SOUTHWEST` exit from Outside Blockhouse (#174) that lets you go around the building is gated purely by the global game clock, **G99**:
 
@@ -23,7 +37,7 @@ So the dog leaving and the SW route opening are **both side effects of the same 
 | Pair | Related? |
 |---|---|
 | Dog (#391) ↔ Blockhouse (#73) | **No.** The blockhouse's own handler (`0x3B224`) only does generic "no windows/doors visible" and enter/climb checks — it never references the dog. It's just the building the dog happens to be chained to. |
-| Dog (#391) ↔ Searchlight (#570) | **Yes.** Waking the dog triggers the searchlight/capture chain, and — as detailed below — the searchlight's own "break it" interaction checks the dog's presence to decide the outcome. |
+| Dog (#391) ↔ Searchlight (#570) | **Yes, and both routes end the same way.** Waking the dog triggers the searchlight/MP-capture/death chain, and — as detailed below — the searchlight's own "break it" interaction checks the dog's presence but only to pick the flavor text; either way it ends in the identical death sequence. |
 | Dog (#391) ↔ SW exit | **No** (see above) — purely the G99 clock. |
 
 ## Object References
@@ -116,7 +130,7 @@ One verb code calls `0x217E8` directly with no sleep check at all — this actio
 ### 9. Fallback
 `SCAN_TABLE` against global table **GCB** (79 entries): if matched, "A second look at the sleeping brute" + paddr text (global **G63**); otherwise falls through to the default library response.
 
-## Waking the Dog (`0x217E8` → `0x21894`)
+## Waking the Dog (`0x217E8` → `0x21894`) — always fatal
 
 ```
 PRINT "[dog] lifts a heavy eyelid"
@@ -127,16 +141,19 @@ PRINT "It peers at you for a moment, yawns and drifts back to sleep. ...
 CALL_1S 0x21894
 ```
 
-`0x21894` escalates into the base's guard/searchlight response:
+`0x21894` unconditionally escalates into the base's guard/searchlight/death chain — there is no branch out of it:
 
 | Routine | Effect |
 |---------|--------|
 | `0x3B438` | "…a commotion worthy of an American Kennel Club convention." |
 | `0x3B464` | "Hold it!" — you raise your hands |
 | `0x3B49C` | A guard's silhouette in the searchlight glare: "You… you some kinda spy or somethin'?" |
-| `0x3B6E0` | Jeeps converge — capture/chase sequence |
+| `0x3B6E0` | "Within moments you're surrounded by a dozen MPs, armed and trigger-happy." |
+| `0x3B714` | "They... drag you off to meet... the Lieutenant, who'll deal with you... right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he's obliterated by a multigigaton atomic blast, along with..." |
+| `0x3B804` | "...much of the state of New Mexico." → `CALL 0x28C40` |
+| `0x28C40` | Trinity's death handler — moves the player to object #439, "The River" |
 
-These same routines are also invoked from the **room's own per-turn handler** (`0x26DA4`, object #174 prop #50) and the **searchlight's own handler** (`0x3B290`, object #570 prop #50) — confirming the dog, the searchlight, and the guard patrol are one integrated stealth encounter, not independent events.
+So `0x21894` isn't a capture/chase scare, it's the game's death sequence. These same routines are also invoked from the **room's own per-turn handler** (`0x26DA4`, object #174 prop #50) and the **searchlight's own handler** (`0x3B290`, object #570 prop #50) — confirming the dog, the searchlight, and the guard patrol are one integrated (and uniformly lethal) stealth encounter, not independent events.
 
 ## Breaking the Searchlight (Object #570, routine `0x3B290`)
 
@@ -199,9 +216,9 @@ THROW X AT searchlight, heavy enough (>2) — breaks it → no REMOVE_OBJ / no r
 
 `0x110CC` is the routine that actually deletes the object (`REMOVE_OBJ`, defaulting its argument to `G6D` when called with none). Both failure paths (the clean "OVER" miss, and the "too light" bounce) call it — the object is genuinely destroyed/lost, consistent with the flavor text ("disappears behind the blockhouse," "slides off the rim"). The **success** path — breaking the light with `AT` and a heavy-enough object — never calls it and never repositions the object either. Since nothing changes its parent, it simply stays wherever it was (i.e. still in your inventory). **Fail, and you permanently lose the item. Succeed, and you keep it.**
 
-### The dog decides what happens next
+### Breaking the light is never safe — the dog only picks the flavor text before the same death
 
-Assuming `AT` + a heavy-enough object gets past both checks, what happens after the light dies depends on whether the dog is still there:
+Assuming `AT` + a heavy-enough object gets past both checks, what happens after the light dies depends on whether the dog is still there — but **both branches end in the identical MP-capture/death chain** (`0x3B464` → `0x3B49C` → `0x3B6E0` → `0x3B714` → `0x3B804` → `0x28C40`, see "Waking the Dog" above). Traced both:
 
 ```
 → "The powerful beam of [searchlight] flickers and dies"
@@ -210,10 +227,10 @@ Assuming `AT` + a heavy-enough object gets past both checks, what happens after 
 → JIN OBJECT391 OBJECT174 [FALSE] 0x3B3F3   ; is the dog still here?
 ```
 
-- **Dog still present** (before the scripted G99==27 recall) → "As your eyes adjust to the gloom, you hear a deep, menacing growl. You turn and find yourself one inch away from the longest set of choppers you've ever seen." → `CALL 0x21894`, the *same* capture sequence as waking it directly. Breaking the light while the still-sleeping dog is right next to you in the resulting darkness is worse, not better.
-- **Dog already gone** (after G99 > 27, post-recall) → falls to `0x1D4B8` instead — a different branch (the same "hinge squeaks" routine used in the recall event), with no dog-mauling risk.
+- **Dog still present** → "As your eyes adjust to the gloom, you hear a deep, menacing growl. You turn and find yourself one inch away from the longest set of choppers you've ever seen." → `CALL 0x21894` → death.
+- **Dog already gone** → jumps to `0x3B3F3` → `CALL 0x1D4B8` — the same "hinge squeaks..." routine used in the scripted recall event (see below). This routine prints its flavor text (with or without "It's time, Wolf!", depending on the same `JIN OBJECT391 OBJECT174` check, purely cosmetic at this point) and then **unconditionally** falls through to `CALL 0x3B464 → 0x3B49C → 0x3B6E0` — the identical death chain, just preceded by "stumble down the road, away from the crunch of footsteps" instead of a growl.
 
-So disabling the searchlight is only safe *after* the dog has left — before that point it's a trap, not a solution.
+An earlier pass at this file read the "dog already gone" branch as safe because it looked like a different, harmless routine (`0x1D4B8`) — but `0x1D4B8` itself terminates in `0x3B6E0`, so there is **no scenario in the disassembly where breaking the searchlight survives.** It doesn't matter whether the dog is there, gone, or the object is heavy enough — reaching the "beam flickers and dies" success text is itself already committed to the kill.
 
 ## The Roadrunner Side-Encounter (Object #376)
 
@@ -222,12 +239,56 @@ Object #376 is a wandering "roadrunner" companion animal (Parent = 0 until it's 
 When the roadrunner's current room contains the sleeping dog (`JIN OBJECT391 <roadrunner's room>`), a special vignette triggers instead of ordinary wandering text — this is **not player-commanded**, it fires automatically as part of the roadrunner's AI:
 
 1. `0x1CA8C` — the roadrunner "notices the German shepherd," perches on its head, and starts pecking at sand fleas behind its ears. Sets ATTRIBUTE11 on the dog (marks "roadrunner currently harassing it") and ATTRIBUTE3 (first-encounter flag).
-2. `0x1CBB0` — next turn, the dog "lifts an eyelid and peeks up at the bird." Its expression "hardens from sleepy distraction to annoyance... and then to outrage!" It snaps at the roadrunner, which "digs in and holds on for dear life" — then **"the dog sees you"** and calls `0x21894`, the *same* searchlight/guard capture sequence as the player directly waking it.
+2. `0x1CBB0` — next turn, the dog "lifts an eyelid and peeks up at the bird." Its expression "hardens from sleepy distraction to annoyance... and then to outrage!" It snaps at the roadrunner, which "digs in and holds on for dear life" — then **"the dog sees you"** and calls `0x21894`, the *same* fatal death sequence as the player directly waking it.
 3. Alternatively (`0x1C633`, checked first each turn), the roadrunner can lose interest on its own: "it abandons the dog, trots back to your side" (`0x1CCA8`) — a safe resolution, but one the player doesn't control turn-to-turn.
 
-**This is a coin-flip escalation, not a subduing tool.** Letting the roadrunner wander near the dog can just as easily *cause* the capture sequence as end harmlessly. It has no code path that changes the SW exit's `G99` gate or removes the dog early — the dog's departure is handled entirely by the scripted event below, independent of the roadrunner.
+**This is a coin-flip between harmless and fatal, not a subduing tool.** Letting the roadrunner wander near the dog can just as easily *kill the player* as end harmlessly. It has no code path that changes the SW exit's `G99` gate or removes the dog early — the dog's departure is handled entirely by the scripted event below, independent of the roadrunner. Practical implication: don't lure the roadrunner (#376) anywhere near the Blockhouse while the dog is still there.
 
-## Scripted Dog Recall ("It's time, Wolf!")
+### The same routine (`0x1C5BC`) also resets the tower's G9C budget — CONFIRMED WORKING
+
+Further down this exact roadrunner-behaviour routine (past the dog-pecking
+vignette, at `0x1C8DA`-`0x1C8F5`), gated on the roadrunner's `GET_PARENT` being
+either the Blockhouse (#174) directly, or an open birdcage (#13) that is itself
+in the Blockhouse, with the dog also at #174 and global **G90** currently 0: it
+does `STORE G90 0x03` and `STORE G9C 0x02` — resetting the New Mexico tower's
+turn budget (see `data/trinity_tower_puzzle.md`) back to 2, plus a 3-turn grace
+window where that budget doesn't drain at all.
+
+This was initially hard to trigger because the *same* routine has two internal
+dead ends (`0x1C633`, `0x1C72C`/`0x1C76E`) that fire first whenever the player
+is standing in the same room as the roadrunner — matching point 3 above (the
+"loses interest, trots back to your side" resolution) and the birdcage's own
+permanent container flag respectively. **The missing piece: those dead ends
+only exist on the branch taken when the roadrunner shares the player's current
+room.** If the player is elsewhere, the routine instead calls a generic
+visibility check and — if the roadrunner isn't reachable from where the player
+is standing — jumps straight past both dead ends into the reset logic.
+
+**Confirmed recipe, live-tested**: get the roadrunner into the *open* birdcage
+at Outside Blockhouse (dog still in its default spot), then simply leave the
+room — one turn away is enough. `G9C` refilled from 1 to 2 with no death and
+no player-facing feedback at all (the reset block itself has no `PRINT`
+anywhere in it). Has to happen before `G99 > 27`, since the dog's scripted
+departure at tick 27 (below) permanently breaks the `JIN(dog,
+OutsideBlockhouse)` precondition this reset also requires. Full trace,
+recipe, and location-hardcoding caveats in `data/trinity_tower_puzzle.md`.
+
+### A genuine scoring puzzle involving the roadrunner — 3 points, unrelated to the dog
+
+Separate from all of the above: routine `0x21298` (reachable from the
+roadrunner's action handler via both GIVE and SHOW) scores **3 points** for
+giving/showing the **steel key** (object #135) to the roadrunner while both of
+you are at **"Behind the Shed"** (object #437, same New Mexico desert zone).
+The roadrunner sneaks off ("a gray torpedo scoots under the jeeps... busy
+technicians fail to notice the fearless creature plucking the key from its
+[hiding spot]"), then returns and drops the key at your feet, triggering the
+score helper (`0x146DC`), gated on a first-time-only flag. This has nothing to
+do with the dog/searchlight/Blockhouse-room escalation paths below (still
+confirmed scoreless) — it's a different roadrunner interaction at a different
+room entirely, easy to conflate with the G9C-reset trick above since both
+involve manipulating the same wandering NPC.
+
+## Scripted Dog Recall ("It's time, Wolf!") — kills you if you're standing at the Blockhouse
 
 Routine `0x1D390`, run once per relevant clock tick:
 
@@ -239,18 +300,40 @@ JE G99 0x1B [FALSE] ...                ; specifically tick 27:
   JE GAE 0x01B5 0xAE [FALSE] ...       ;   if player is at room 437 or Blockhouse (174)...
     CALL 0x1D55C / 0x1DAB4              ;   ...print the flare going up
     JE GAE 0xAE [FALSE] ...
-      CALL 0x1D4B8   ; "A hinge squeaks... 'It's time, Wolf!' calls a voice" (at Blockhouse)
+      CALL 0x1D4B8   ; at Blockhouse specifically — see below
       -- else --
-      "The GIs hurry out of their jeeps and take cover..." (at room 437)
+      "The GIs hurry out of their jeeps and take cover..." (at room 437 — flavor only, no death call)
 PUT_PROP OBJECT174 PROPERTY33 0x00
 PUT_PROP OBJECT174 PROPERTY28 0x00
-REMOVE_OBJ OBJECT391                    ; dog leaves the world, unconditionally
+REMOVE_OBJ OBJECT391                    ; dog leaves the world, unconditionally, regardless of player location
 ```
 
-This fires at a single fixed point in the story clock (**G99 == 0x1B / 27**) regardless of player action — if the player happens to be at the Blockhouse or room 437 at that moment they get an eyewitness description of the dog being called off ("Wolf," presumably the dog's actual name, matches its vocab synonym); otherwise it just happens offscreen. Either way, the dog is gone for the rest of the game from this point on. This is presumably tied to the historical Trinity test's real timeline (dawn shift-change / imminent detonation), not to anything the player did.
+**Corrected finding: `0x1D4B8` is not harmless flavor text — it's the same death routine documented above.** Its body:
+
+```
+PRINT "A hinge squeaks on the far side of the [blockhouse]"
+JIN OBJECT391 OBJECT174 [FALSE] 0x1D4F2
+  PRINT ". 'It's time, Wolf!' calls a voice"      ; only if the dog is still physically present
+PRINT ". You stumble down the road, away from the crunch of footsteps."
+CALL 0x3B464 → 0x3B49C → 0x3B6E0                   ; unconditional — runs regardless of the JIN result above
+```
+
+So the `JIN` check only picks which flavor sentence prints ("It's time, Wolf!" vs. not) — it has **no bearing on survival**. What actually gates survival is *where the player is standing* when G99 hits 27, checked earlier in `0x1D390`:
+
+- **Player at room #437** → "The GIs hurry out of their jeeps and take cover in some [building] nearby." — flavor only, `0x1D4B8` (and its death chain) is **never called**. Safe.
+- **Player at the Blockhouse (#174) itself** → `CALL 0x1D4B8` → unconditional `0x3B464 → 0x3B49C → 0x3B6E0 → 0x3B714 → 0x3B804 → 0x28C40` (death handler, "The River"). **Fatal**, independent of anything the player did to the dog or searchlight.
+- **Player anywhere else** → neither branch runs; the dog is still removed from the world offscreen, no death risk, no flavor text at all.
+
+The dog's departure itself (`REMOVE_OBJ OBJECT391`) is unconditional and location-independent — it happens at tick 27 no matter where the player is. Only the eyewitness version of that event, specifically from inside room #174, is booby-trapped. This is presumably tied to the historical Trinity test's real timeline (dawn shift-change / imminent detonation), not to anything the player did — but the practical takeaway is: **don't be at the Blockhouse when the clock reaches 27.**
 
 ## Summary
 
-Object #391 is a chained, sleeping guard dog outside the Blockhouse (#174). The blockhouse (#73) itself is passive scenery — its handler never references the dog. The searchlight (#570), however, is a genuine second half of the same encounter: most direct dog interactions (examining, feeding, throwing things, insults, smelling, attacking) are safe or comedic no-ops, but a subset of touch/pet-type verbs risk waking it (ATTRIBUTE23 check), one verb code (`0x95`) wakes it unconditionally, and a wandering roadrunner companion (#376) can independently trigger the same escalation just by lingering near it. Waking the dog by any of these paths triggers the searchlight sweep and a shared guard capture/chase sequence. The relationship also runs the other way: trying to disable the searchlight by throwing something heavy at it only ends well if the dog has *already* left — otherwise breaking the light plunges you into the dark right next to it, triggering the same capture sequence.
+Object #391 is a chained, sleeping guard dog outside the Blockhouse (#174). The blockhouse (#73) itself is passive scenery — its handler never references the dog. The searchlight (#570), however, is a genuine second half of the same encounter: most direct dog interactions (examining, feeding, throwing things, insults, smelling, attacking) are safe or comedic no-ops, but a subset of touch/pet-type verbs risk waking it (ATTRIBUTE23 check), one verb code (`0x95`) wakes it unconditionally, and a wandering roadrunner companion (#376) can independently trigger the same escalation just by lingering near it.
 
-**None of this affects mobility around the building**, though. The NW exit around the blockhouse is always open; the SW exit opens once the world clock (G99) passes tick 27 — the same tick at which the dog is unconditionally scripted to be called away and removed from the game. The dog's departure and the SW route opening are parallel effects of the same clock, not cause-and-effect; the dog↔searchlight relationship is real, but the dog↔movement and dog↔blockhouse relationships are not.
+**Every one of those escalation paths is fatal, not a capture/chase encounter.** Waking the dog, breaking the searchlight (whether the dog is present or already gone), and simply standing in room #174 when the world clock (G99) hits tick 27 all converge on the identical `0x3B464 → 0x3B49C → 0x3B6E0 → 0x3B714 → 0x3B804 → 0x28C40` chain — Trinity's actual death handler ("dragged off to meet... the Lieutenant... obliterated by a multigigaton atomic blast," then moved to object #439, "The River"). There is no branch in any of these routines that leads back to safety once triggered. No score is attached to any outcome here either — Trinity's score-increment helper (`0x146DC`, global **G9A**) is never called from anywhere in the dog/searchlight/blockhouse/recall code.
+
+Two genuinely useful, non-fatal things *do* live nearby, both confirmed working: the **steel-key roadrunner puzzle** (3 points, at "Behind the Shed" — see above) and the **G9C tower-budget reset** (get the roadrunner into an open birdcage here, dog still present, then leave the room — see above and `data/trinity_tower_puzzle.md`). Both require the player to *not* be triggering any of the escalation paths above while doing them.
+
+**Mobility around the building is the one thing genuinely decoupled from all of this.** The NW exit around the blockhouse is always open and always safe; the SW exit opens once the world clock (G99) passes tick 27 — the same tick at which the dog is unconditionally scripted to be called away and removed from the game (`REMOVE_OBJ OBJECT391`, location-independent). The dog's departure and the SW route opening are parallel effects of the same clock, not cause-and-effect. But that same clock tick is also the trigger for the one location-dependent death in this encounter: if the player happens to be standing in room #174 itself (not room #437, not elsewhere) at the moment G99 reaches 27, the "It's time, Wolf!" narration routine (`0x1D4B8`) unconditionally kills the player regardless of the dog or searchlight state.
+
+**Practical guidance:** treat the Blockhouse as a look-don't-touch location. Don't interact with the dog beyond safe verbs (examine, smell), don't lure the roadrunner nearby, don't throw anything at the searchlight, and don't be at room #174 specifically when the story clock approaches tick 27 — move on before then, or be at a different room, and let the recall event happen offscreen.

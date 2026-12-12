@@ -1,0 +1,1290 @@
+
+[Transcript started: C:\Users\Gavin\Documents\Projects\software\infocom\gameplay\trinity\transcript_260725_01.txt]
+                                                                                
+Copyright (C)1986 Infocom, Inc. All rights reserved.
+
+[Press any key to begin.]
+                                                                                
+Sharp words between the superpowers. Tanks in East Berlin. And now, reports the BBC, rumors of a satellite blackout. It’s enough to spoil your continental breakfast.
+
+But the world will have to wait. This is the last day of your $599 London Getaway Package, and you’re determined to soak up as much of that authentic English ambience as you can. So you’ve left the tour bus behind, ditched the camera and escaped to Hyde Park for a contemplative stroll through the Kensington Gardens.
+
+Palace Gate
+
+A tide of perambulators surges north along the crowded Broad Walk. Shaded glades stretch away to the northeast, and a hint of color marks the western edge of the Flower Walk.
+Palace Gate
+>restore
+Restore from file: 
+> save_260718_08.sav
+
+[RESTORE completed.]
+                                                                                
+Jeep
+
+Comfort was clearly not a consideration in the design of this jeep. The seat is narrow and hard, and your shin is scrunched up against a radio bolted to the floor.
+
+There’s a birdcage here.
+Jeep
+>sw
+You can’t move around like that in a jeep.
+
+>exit jeep
+You clamber out of the jeep.
+
+Paved Road
+
+The roadrunner hops to your side.
+
+"Zero minus forty-five seconds. Commence auto-sequence."
+
+"We copy, Baker. Sequencer affirmative. Good luck."
+    Paved Road
+>sw
+You streak across the desert.
+
+Desert
+
+Nothing breaks the monotony of the barren desert around you.
+
+"Zero minus thirty seconds. All personnel should face away from Zero at this time."
+          Desert
+>sw
+There’s nothing but trackless desert in that direction.
+
+>restore
+Restore from file: 
+> save_260718_08.sav
+
+[RESTORE completed.]
+                                                                                
+Jeep
+
+Comfort was clearly not a consideration in the design of this jeep. The seat is narrow and hard, and your shin is scrunched up against a radio bolted to the floor.
+
+There’s a birdcage here.
+Jeep
+>se
+You can’t move around like that in a jeep.
+
+>exit jeep
+You clamber out of the jeep.
+
+Paved Road
+
+The roadrunner hops to your side.
+
+"Zero minus forty-five seconds. Commence auto-sequence."
+
+"We copy, Baker. Sequencer affirmative. Good luck."
+    Paved Road
+>se
+You streak across the desert.
+
+Paved Road
+
+"Zero minus thirty seconds. All personnel should face away from Zero at this time."
+          Paved Road
+>se
+You zoom over the landscape.
+
+Northwest of Tower
+
+"Zero minus fifteen seconds. Fourteen. Thirteen. Twelve. Eleven."
+          Northwest of Tower
+>se
+The desert streaks past.
+
+Base of Tower
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+There’s a padlock here. Inside the padlock you see a steel key.
+
+"Zero minus ten seconds. Nine seconds. Eight. Seven. Six. Five seconds. Four. Three. Two."
+
+You hear a loud clunk at the word "One."
+
+All at once the tower disappears in a flash of startling brilliance! You jam your hands over your eyes in the awful glare; never see the fireball closing in at many times the speed of sound; and never feel the stellar heat that annihilates much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 530 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260718_07.sav
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner scratches impatiently on the ground.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+There’s a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>nw
+You zoom over the landscape.
+
+Northwest of Tower
+
+Stubby poles draped with instrument lines follow a paved road northwest into the desert, while a dirt trail curves away to the south.
+
+The tower is a dim outline against the southeast mountains.
+             Northwest of Tower
+>nw
+The desert streaks past.
+
+Paved Road
+
+A paved road leads northwest across the gray desert, and southeast towards the tower.
+                  Paved Road
+>nw
+The ground blurs beneath your feet.
+
+Paved Road
+
+Your eyes follow the instrument lines northwest, where a cluster of shelters and searchlights is visible on the horizon. The paved road continues in that direction, and also leads southwest.
+
+An abandoned jeep is parked nearby.
+          Paved Road
+>enter jeep
+[opening the door first]
+
+You climb into the jeep.
+
+Jeep
+
+Comfort was clearly not a consideration in the design of this jeep. The seat is narrow and hard, and your shin is scrunched up against a radio bolted to the floor.
+
+Whoever was driving this jeep left it in an awful hurry. There’s a wallet on the floor at your feet.
+          Jeep
+>examine radio dial
+The dial is calibrated with numbers from 20 to 80. Right now it’s set to 67.
+
+[Your score just went up by 3 points. The total is now 88 out of 100.]
+
+A distant glare lights the desert! You watch as a rocket flare streaks upward, curves in a graceful arc and fades.
+
+>exit jeep
+You clamber out of the jeep.
+
+Paved Road
+
+The roadrunner reappears at your side.
+    Paved Road
+>se
+You streak across the desert.
+
+Paved Road
+          Paved Road
+>se
+You zoom over the landscape.
+
+Northwest of Tower
+          Northwest of Tower
+>se
+The desert streaks past.
+
+Base of Tower
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+There’s a padlock here. Inside the padlock you see a steel key.
+                  Base of Tower
+>turn walker slider to 67
+[You don’t need to use the word "walker" to complete this story.]
+
+>turn slider to 67
+You move the slider until it points to the number 67.
+
+[Your score just went up by 3 points. The total is now 91 out of 100.]
+
+>raise antenna
+You pull the antenna out of the walkie-talkie, extending it to its full length.
+
+The roadrunner hops to your side.
+
+>turn walkie on
+[the walkie-talkie]
+
+You turn on the rocker switch.
+
+>listen
+The walkie-talkie hisses quietly.
+
+The roadrunner looks up at you inquisitively.
+
+"Zero minus three minutes."
+
+>press talk button
+[This story can’t understand the word "talk" when you use it that way.]
+
+>press walkie button
+You can’t see any walkie button here.
+
+>examine walkie
+[the walkie-talkie]
+
+The walkie-talkie has a rocker switch, a numbered slider, a telescoping antenna (now raised) and a large orange button.
+
+>press orange button
+You squeeze the orange button.
+
+Zap! A painful electric shock shoots up your arm. The walkie-talkie falls from your grasp and lands at your feet.
+
+The roadrunner emits a brief squawk.
+
+"Who’s takin’ care of the WACS in Fubar, Baker?" (General laughter.)
+
+>press orange button
+Are you sure you want to touch that orange button again?
+
+[Please type YES or NO.] >yes
+
+Zap! A painful electric shock shoots up your arm.
+
+A voice in your ear sighs, "Masochist."
+
+"Ninety seconds to auto-sequencer. Mark."
+
+>save
+Save to file: 
+> save_260725_01.sav
+[Saving to save_260725_01.sav]
+
+[SAVE completed.]
+                                                                                Base of Tower
+>t
+Your wristwatch says it’s 5:27:45 am.
+
+>wait
+Time passes.
+
+The roadrunner watches every move you make.
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>wait
+Time passes.
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>t
+Your wristwatch says it’s 5:28:15 am.
+
+>wait
+Time passes.
+
+The roadrunner scoots between your legs.
+
+"Forty-five seconds to auto-sequencer."
+
+>wait
+Time passes.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>wait
+Time passes.
+
+The roadrunner is eyeing you with interest.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+A third flare arcs across the sky and disappears.
+
+>wait
+Time passes.
+
+"Zero minus forty-five seconds. Commence auto-sequence."
+
+"We copy, Baker. Sequencer affirmative. Good luck."
+
+>open breaker
+You lift the handle of the circuit breaker.
+
+The roadrunner scampers around your feet.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Is this a scrub, Baker?"
+
+"Affirmative, Able. Sequencer’s going. Too late to risk it. This is a scrub, everybody. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 528 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>t
+Your wristwatch says it’s 5:27:45 am.
+
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the positive line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>wait
+Time passes.
+
+The roadrunner scoots between your legs.
+
+"Looks like a no-go without X, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 523 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the positive line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>close breaker
+You close the handle of the circuit breaker.
+
+"Hold on, Able. X just woke up again."
+
+A sigh of relief. "Sounds like a wet line somewhere."
+
+"The kid’s keepin’ an eye on it, Pittsburg. If it dies again before the sequencer takes over, we’re gonna have to scrub."
+
+"Roger, Baker. Lotta crossed fingers up here."
+
+[Your score just went up by 1 point. The total is now 92 out of 100.]
+
+The roadrunner scoots between your legs.
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>open breaker
+You lift the handle of the circuit breaker.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 92 points out of 100, in 524 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the ground line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>close breaker
+You close the handle of the circuit breaker.
+
+"Hold on, Able. X just woke up again."
+
+A sigh of relief. "Sounds like a wet line somewhere."
+
+"The kid’s keepin’ an eye on it, Pittsburg. If it dies again before the sequencer takes over, we’re gonna have to scrub."
+
+"Roger, Baker. Lotta crossed fingers up here."
+
+[Your score just went up by 1 point. The total is now 92 out of 100.]
+
+The roadrunner scoots between your legs.
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>wait
+Time passes.
+
+"Forty-five seconds to auto-sequencer."
+
+>wait
+Time passes.
+
+The roadrunner is eyeing you with interest.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>open breaker
+You lift the handle of the circuit breaker.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 92 points out of 100, in 526 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the detonator line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>wait
+Time passes.
+
+The roadrunner scoots between your legs.
+
+"Looks like a no-go without X, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 523 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the positive line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+"Looks like a no-go without X, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 523 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the detonator line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>close breaker
+You close the handle of the circuit breaker.
+
+"Hold on, Able. X just woke up again."
+
+A sigh of relief. "Sounds like a wet line somewhere."
+
+"The kid’s keepin’ an eye on it, Pittsburg. If it dies again before the sequencer takes over, we’re gonna have to scrub."
+
+"Roger, Baker. Lotta crossed fingers up here."
+
+[Your score just went up by 1 point. The total is now 92 out of 100.]
+
+The roadrunner scoots between your legs.
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>open breaker
+You lift the handle of the circuit breaker.
+
+"X-unit just went out again, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 92 points out of 100, in 524 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the informer line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>examine box
+The open box is several feet in length.
+
+The roadrunner scoots between your legs.
+
+"Looks like a no-go without X, Able."
+
+A steady hiss fills the silence. "Damn," sobs a bitter voice.
+
+"Baker to all units. This is a scrub, guys. Repeat, scrub it."
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you slam the box shut and crawl off to hide in the desert. But you bowl headfirst into a Joshua tree, and your vacation shorts snag on a prickly pear bush just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 91 points out of 100, in 523 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260725_01.sav
+[Restoring from save_260725_01.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner watches every move you make.
+
+An open box is lying across the ground nearby. Inside you see a control panel.
+
+You see a walkie-talkie and a padlock here. Inside the padlock you see a steel key.
+Base of Tower
+>open breaker
+You lift the handle of the circuit breaker.
+
+"What the... ?" mutters the walkie-talkie.
+
+"I didn’t copy, Baker."
+
+"Aw, hell." You hear a flurry of excited voices. "Baker to all units. We have 100% continuity loss towerside. Repeat, zero continuity."
+
+A chorus of expletives fills the airwaves. "Check your idiot bulb, Baker. I replaced two duds last night."
+
+"Able, my bulb lights up real pretty. Is this a scrub?"
+
+"I dunno. Ask the kid if he reconnected the detonator line on X after the continuity check."
+
+A burst of static. "The kid ain’t laughin’, Able."
+
+"Zero minus two minutes. All personnel whose duties do not specifically require otherwise will now assume a prone position, with face and eyes directed away from Zero."
+
+A siren wails through the walkie-talkie.
+
+Another flare arcs across the sky, sputters prematurely and blinks out.
+
+>close breaker
+You close the handle of the circuit breaker.
+
+"Hold on, Able. X just woke up again."
+
+A sigh of relief. "Sounds like a wet line somewhere."
+
+"The kid’s keepin’ an eye on it, Pittsburg. If it dies again before the sequencer takes over, we’re gonna have to scrub."
+
+"Roger, Baker. Lotta crossed fingers up here."
+
+[Your score just went up by 1 point. The total is now 92 out of 100.]
+
+The roadrunner scoots between your legs.
+
+"Auto-sequencer in sixty."
+
+"Roger. Six-oh seconds."
+
+>press orange button
+Are you sure you want to touch that orange button again?
+
+[Please type YES or NO.] >yes
+
+Zap! A painful electric shock shoots up your arm.
+
+"Masochist," intones a voice in your ear.
+
+"Forty-five seconds to auto-sequencer."
+
+>examine box
+The open box is several feet in length.
+
+The roadrunner is eyeing you with interest.
+
+The music on the walkie-talkie distorts badly. "Thirty seconds to auto-sequencer."
+
+>look inside box
+You see a control panel inside the box.
+
+"Zero minus one minute. Sequencer will assume control in fifteen seconds."
+
+A third flare arcs across the sky and disappears.
+
+>examine control panel
+The control panel is covered with a bewildering array of instruments, clustered around a heavy-duty circuit breaker.
+
+The roadrunner scampers around your feet.
+
+"Zero minus forty-five seconds. Commence auto-sequence."
+
+"We copy, Baker. Sequencer affirmative. Good luck."
+
+>break control panel
+Trying to destroy the control panel wouldn’t do anything useful.
+
+"Zero minus thirty seconds. All personnel should face away from Zero at this time."
+
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+"Zero minus fifteen seconds. Fourteen. Thirteen. Twelve. Eleven."
+
+Tower Landing
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 92 points out of 100, in 530 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >quit
+

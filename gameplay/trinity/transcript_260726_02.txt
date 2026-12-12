@@ -1,0 +1,1027 @@
+
+[Transcript started: C:\Users\Gavin\Documents\Projects\software\infocom\gameplay\trinity\transcript_260726_02.txt]
+                                                                                
+Copyright (C)1986 Infocom, Inc. All rights reserved.
+
+[Press any key to begin.]
+                                                                                
+Sharp words between the superpowers. Tanks in East Berlin. And now, reports the BBC, rumors of a satellite blackout. It’s enough to spoil your continental breakfast.
+
+But the world will have to wait. This is the last day of your $599 London Getaway Package, and you’re determined to soak up as much of that authentic English ambience as you can. So you’ve left the tour bus behind, ditched the camera and escaped to Hyde Park for a contemplative stroll through the Kensington Gardens.
+
+Palace Gate
+
+A tide of perambulators surges north along the crowded Broad Walk. Shaded glades stretch away to the northeast, and a hint of color marks the western edge of the Flower Walk.
+Palace Gate
+>restore
+Restore from file: 
+> save_260718_06.sav
+
+[RESTORE completed.]
+                                                                                
+Behind the Shed
+
+You’re hiding behind a small storage shed.
+
+Peeking around the corner, you see a large earth-covered shelter immediately to the northeast. Several jeeps, manned by nervous GIs, are parked around the shelter’s open entrance.
+
+Muted voices and crackling radios can be heard inside the shelter.
+
+The roadrunner scoots between your legs.
+Behind the Shed
+>i
+You’re holding a steel key, a screwdriver, a walkie-talkie, a paper bag, a birdcage and a lantern. You’re wearing a wristwatch, a green boot, a red boot and a pair of binoculars, and you have a steak knife and a credit card in your pocket.
+
+>catch road runner
+[You don’t need to use the word "runner" to complete this story.]
+
+>take road runner
+[This story doesn’t recognize the word "runner."]
+
+>take roadrunner
+Your load is too heavy.
+
+>drop lantern
+You put down the lantern.
+
+The roadrunner is eyeing you with interest.
+
+>take roadrunner
+You take the roadrunner.
+
+The roadrunner pecks angrily at your fingers with its sharp beak. Ouch!
+
+>put roadrunner in cage and close cage
+The roadrunner pecks furiously at your hand, but you grit your teeth and stuff the protesting bird into the cage.
+
+The roadrunner flutters anxiously around the cage.
+
+You close the birdcage.
+
+The roadrunner glares at you from inside the birdcage.
+
+>i
+You’re holding a steel key, a screwdriver, a walkie-talkie, a paper bag and a birdcage. Inside the birdcage you see a roadrunner. You’re wearing a wristwatch, a green boot, a red boot and a pair of binoculars, and you have a steak knife and a credit card in your pocket.
+
+>[Location display on]
+
+>#loc
+
+[Obj#437: Behind the Shed]
+> [Map logging to C:\Users\Gavin\Documents\Projects\software\infocom\gameplay\trinity\map.txt]
+
+>#map
+
+[Obj#437: Behind the Shed]
+> sw
+You zoom over the landscape.
+
+Desert
+
+Empty tracts of desert surround you on every side.
+               Desert
+>
+[Obj#132: Desert]
+> sw
+There’s nothing but trackless desert in that direction.
+
+>
+[Obj#132: Desert]
+> 
+[What?]
+
+>
+[Obj#132: Desert]
+> w
+The desert streaks past.
+
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+The roadrunner is quietly sulking inside the birdcage.
+      Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> drop cage
+Dropped.
+
+The German shepherd twitches.
+
+>
+[Obj#174: Outside Blockhouse]
+> look
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+
+The roadrunner paces back and forth inside the birdcage.
+
+>
+[Obj#174: Outside Blockhouse]
+> save
+Save to file: 
+> save_260726_05.sav
+[Saving to save_260726_05.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> wait
+Time passes.
+
+The roadrunner glares at you from inside the birdcage.
+
+>
+[Obj#174: Outside Blockhouse]
+> wait
+Time passes.
+
+The German shepherd growls softly.
+
+>
+[Obj#174: Outside Blockhouse]
+> wait
+Time passes.
+
+The roadrunner is quietly sulking inside the birdcage.
+
+>
+[Obj#174: Outside Blockhouse]
+> wait
+Time passes.
+
+The roadrunner is quietly sulking inside the birdcage.
+
+The German shepherd turns over.
+
+A loudspeaker crackles to life. "Minus five minutes. Personnel, prepare to assume safe positions."
+
+A distant glare lights the desert! You watch as a rocket flare streaks upward, curves in a graceful arc and fades.
+
+>
+[Obj#174: Outside Blockhouse]
+> save
+Save to file: 
+> save_260726_06.sav
+[Saving to save_260726_06.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> open birdcard
+[The word "birdcard" isn’t in the vocabulary that you can use.]
+
+>
+[Obj#174: Outside Blockhouse]
+> open bird cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> restore
+Restore from file: 
+> save_260726_06.sav
+[Restoring from save_260726_06.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> ne
+The ground blurs beneath your feet.
+
+Crossroads
+
+A paved road bears off in a straight northeast/southwest line. Another road bends southeast, and a dirt trail peters off to the northwest.
+                  Crossroads
+>
+[Obj#544: Crossroads]
+> ne
+You streak across the desert.
+
+Paved Road
+
+The tower is a faint outline on the northeast horizon. The paved road leading from it continues southwest, into the desert.
+          Paved Road
+>
+[Obj#120: Paved Road]
+> ne
+You zoom over the landscape.
+
+Southwest of Tower
+
+A paved road leads northeast towards the tower, and southwest into the desert. There’s also a dirt trail bearing north.
+          Southwest of Tower
+>
+[Obj#219: Southwest of Tower]
+> ne
+The desert streaks past.
+
+Base of Tower
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+                  Base of Tower
+>
+[Obj#146: Base of Tower]
+> u
+You grasp the rungs of the ladder and pull yourself upward.
+
+Tower Landing
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 516 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_06.sav
+[Restoring from save_260726_06.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> look
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+
+>
+[Obj#174: Outside Blockhouse]
+> open bird cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> save
+Save to file: 
+> save_260726_07.sav
+[Saving to save_260726_07.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> i
+You’re holding a steel key, a screwdriver, a walkie-talkie and a paper bag. You’re wearing a wristwatch, a green boot, a red boot and a pair of binoculars, and you have a steak knife and a credit card in your pocket.
+
+>
+[Obj#174: Outside Blockhouse]
+> restore 
+Restore from file: 
+> save_260726_06.sav
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> save
+Save to file: 
+> save_260726_08.sav
+[Saving to save_260726_08.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> wait
+Time passes.
+
+The shepherd lifts an eyelid and peeks up at the bird perched on its head. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 512 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_08.sav
+[Restoring from save_260726_08.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+The roadrunner scratches impatiently on the ground.
+
+There’s a birdcage here.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> take cage
+Taken.
+
+The shepherd lifts an eyelid and peeks up at the bird perched on its head. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 512 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_08.sav
+[Restoring from save_260726_08.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+The roadrunner scratches impatiently on the ground.
+
+There’s a birdcage here.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> take cage
+Taken.
+
+The shepherd lifts an eyelid and peeks up at the bird perched on its head. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 512 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_06.sav
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> take roadrunner
+Taken.
+
+The roadrunner pecks angrily at your fingers with its sharp beak. Ouch!
+
+>
+[Obj#174: Outside Blockhouse]
+> put roadrunner in cage
+The roadrunner pecks furiously at your hand, but you grit your teeth and stuff the protesting bird into the cage.
+
+The roadrunner flutters anxiously around the cage.
+
+The German shepherd whines gently.
+
+>
+[Obj#174: Outside Blockhouse]
+> save
+Save to file: 
+> save_260726_09.sav
+[Saving to save_260726_09.sav]
+
+[SAVE completed.]
+                                                                                Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> close cage
+You close the birdcage.
+
+The roadrunner is quietly sulking inside the birdcage.
+
+>
+[Obj#174: Outside Blockhouse]
+> i
+You’re holding a steel key, a screwdriver, a walkie-talkie and a paper bag. You’re wearing a wristwatch, a green boot, a red boot and a pair of binoculars, and you have a steak knife and a credit card in your pocket.
+
+>
+[Obj#174: Outside Blockhouse]
+> take off red boot
+You take off the red boot.
+
+>
+[Obj#174: Outside Blockhouse]
+> take red boot
+You’re already holding the red boot.
+
+The roadrunner is quietly sulking inside the birdcage.
+
+The German shepherd snuffles.
+
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scratches impatiently on the ground.
+
+The roadrunner remembers an especially tasty sand flea, returns to the dog’s head and continues pecking where it left off.
+
+The shepherd lifts an eyelid and peeks up at the bird. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 517 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_09.sav
+[Restoring from save_260726_09.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+It’s already open.
+
+The roadrunner hops out of the birdcage and scratches impatiently on the ground.
+
+The roadrunner remembers an especially tasty sand flea, returns to the dog’s head and continues pecking where it left off.
+
+The shepherd lifts an eyelid and peeks up at the bird. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 514 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_09.sav
+[Restoring from save_260726_09.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> restore 
+Restore from file: 
+> save_260726_06.sav
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> open cahe
+[The word "cahe" isn’t in the vocabulary that you can use.]
+
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> remove red boot
+You take off the red boot.
+
+The shepherd lifts an eyelid and peeks up at the bird perched on its head. Its expression hardens from sleepy distraction to annoyance... and then to outrage!
+
+In a single motion, the monster bounds to its feet and snaps at the roadrunner. The bird digs deep and holds on for dear life as the dog whirls in a frenzied circle, trying to throw off the squalling pest.
+
+Then the dog sees you.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 512 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> restore
+Restore from file: 
+> save_260726_09.sav
+[Restoring from save_260726_09.sav]
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> restore
+Restore from file: 
+> save_260726_06.sav
+
+[RESTORE completed.]
+                                                                                
+Outside Blockhouse
+
+The military blockhouse by the roadside is squat and windowless. A powerful searchlight, mounted on the roof, directs an intense beam towards the northeast horizon.
+
+A great, big German shepherd is curled up against the blockhouse.
+
+There’s a birdcage here. Inside the birdcage you see a roadrunner.
+Outside Blockhouse
+>
+[Obj#174: Outside Blockhouse]
+> take off red boot
+You take off the red boot.
+
+>
+[Obj#174: Outside Blockhouse]
+> take red boot
+You’re already holding the red boot.
+
+The roadrunner looks very unhappy inside the birdcage.
+
+>
+[Obj#174: Outside Blockhouse]
+> open cage
+You open the birdcage.
+
+The roadrunner hops out of the birdcage and scampers around your feet.
+
+The roadrunner notices the German shepherd and perches on its massive head. You stifle a shriek as the silly bird cocks its head this way and that, wondering what to make of the sleeping monster. Then it gives you a sly glance, ruffles its feathers and begins to peck at the sand fleas behind the dog’s ears.
+
+>
+[Obj#174: Outside Blockhouse]
+> throw red boot at searchlight
+You pitch the red boot at the searchlight.
+
+Ping! The powerful beam of the searchlight flickers and dies.
+
+As your eyes adjust to the gloom, you hear a deep, menacing growl. You turn and find yourself one inch away from the longest set of choppers you’ve ever seen.
+
+"Nice puppy," you mumble.
+
+The 110-pound "puppy" strains against its chain, opens its toothy maw and starts a commotion worthy of an American Kennel Club convention.
+
+You stumble backwards to hide as the searchlight sweeps across the road.
+
+"Hold it!" The shout doesn’t say anything about a gun. But you raise your hands over your head, just to be safe.
+
+The figure near the blockhouse studies you in the searchlight’s glare. "You... you some kinda spy or somethin’?"
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                  The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 84 points out of 100, in 514 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >
+[Obj#439: The River]
+> quit
+

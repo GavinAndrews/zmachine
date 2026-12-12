@@ -1293,3 +1293,24 @@ NOTE	#493: Jeep	dial 67
 #247: Tower Landing	#439: The River	look
 #439: The River	#146: Base of Tower	restore
 #146: Base of Tower	#439: The River	open breaker
+#437: Behind the Shed	#132: Desert	sw
+#132: Desert	#174: Outside Blockhouse	w
+#174: Outside Blockhouse	#544: Crossroads	ne
+#544: Crossroads	#120: Paved Road	ne
+#120: Paved Road	#219: Southwest of Tower	ne
+#219: Southwest of Tower	#146: Base of Tower	ne
+#146: Base of Tower	#439: The River	u
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	wait
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	take cage
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	take cage
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	open cage
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	open cage
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	remove red boot
+#439: The River	#174: Outside Blockhouse	restore
+#174: Outside Blockhouse	#439: The River	throw red boot at searchlight

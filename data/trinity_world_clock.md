@@ -34,6 +34,21 @@ So **the clock only advances when something explicitly calls `0x17D10` with a ti
 
 **Practical implication:** most ordinary room-to-room movement in the game (the Blockhouse, the Wabe, etc.) does *not* appear to run through this specific chain — the Blockhouse's own `G99` gate advances via whatever drives its local scene (not traced here), separately from the desert-wander system. Treat the tick-cost numbers below as specific to **desert wandering**, not universal per-move costs.
 
+**Empirically confirmed (live interpreter test, New Mexico/Shack scene): plain
+`wait` commands *do* advance `G99` here**, filling in the gap flagged above.
+From `save_260719_04.sav` (`G99=58`), repeated `wait`s drove it through the
+hour rollover and back up: `3` after 10 waits, `11` after 20, `18` after 30,
+`24` after 40, `29` after 50 — **then it stopped advancing entirely.** 20
+further `wait`s, and separately 20 `look`s, both left it sitting at exactly
+`29`; it will not passively cross 30 by idling or examining things in this
+scene, no matter how many turns are spent. Something else — not yet
+identified, possibly tied to the auto-sequencer/detonation sequence itself —
+has to happen first. So in this specific scene the clock does advance on
+ordinary turns (unlike the desert-wander system's explicit-call-only model),
+but it's soft-capped at 29 short of whatever `G99>=30` unlocks. Full context
+in `data/trinity_tower_puzzle.md` (the tower's `G9C` turn-budget drain is
+gated on `G99<30`, making this cap directly relevant there).
+
 ## Known scene resets (STORE G99 <value>)
 
 Every place the code does `STORE G99 <value>` marks entry into a new scene with its own local clock, paired with a `G41` (hour) reset alongside it where present. All eight resets found in the disassembly are now identified:

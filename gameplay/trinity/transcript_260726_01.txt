@@ -1,0 +1,483 @@
+
+[Transcript started: C:\Users\Gavin\Documents\Projects\software\infocom\gameplay\trinity\transcript_260726_01.txt]
+                                                                                
+Copyright (C)1986 Infocom, Inc. All rights reserved.
+
+[Press any key to begin.]
+                                                                                
+Sharp words between the superpowers. Tanks in East Berlin. And now, reports the BBC, rumors of a satellite blackout. It’s enough to spoil your continental breakfast.
+
+But the world will have to wait. This is the last day of your $599 London Getaway Package, and you’re determined to soak up as much of that authentic English ambience as you can. So you’ve left the tour bus behind, ditched the camera and escaped to Hyde Park for a contemplative stroll through the Kensington Gardens.
+
+Palace Gate
+
+A tide of perambulators surges north along the crowded Broad Walk. Shaded glades stretch away to the northeast, and a hint of color marks the western edge of the Flower Walk.
+Palace Gate
+>restore
+Restore from file: 
+> save_260719_04.sav
+
+[RESTORE completed.]
+                                                                                
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling. You can see an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+A paperback book is lying in the corner.
+Shack
+>i
+You’re holding a lantern, a birdcage, a bag of crumbs and a walkie-talkie. Inside the birdcage you see a lemming. You’re wearing a burial shroud, a wristwatch, a green boot and a red boot, and you have a credit card in your pocket.
+
+>score
+[Your score is 65 points out of 100, in 406 moves. This gives you the rank of Historian.]
+
+>take book
+Your load is too heavy.
+
+You hear the voice again, followed by a sharp clatter. There’s definitely somebody outside.
+
+>drop shroud
+[taking off the burial shroud first]
+
+You put down the burial shroud.
+
+Another voice joins the first. You strain to listen.
+
+"Towerside breaker closed. Check."
+
+"Pittsburg’s on the line, Lieutenant."
+
+"Give him to me, Joe."
+
+>take book
+Your load is too heavy.
+
+The lemming in the cage peers around nervously.
+
+A gust of wind obscures the conversation outside for a few moments. You can pick out the words "focus," "groves" and "surveillance," but little else.
+
+>drop lantern
+Dropped.
+
+All at once the shack is filled with light! It seems to be coming from somewhere outside.
+
+"Lower!" shouts one of the voices.
+
+The light brightens to a hard, steady glare.
+
+>take book
+Taken.
+
+The wind rises again, drowning out the voices altogether.
+
+>read book
+A slip of cardboard falls out of the book as you open it.
+
+You flip through the book, but nothing catches your eye.
+
+You hear a motor revving to life below. One of the voices barks something; there’s a squeal of rubber, and the motor fades into the distance. Then everything is quiet.
+
+>take cardboard
+Taken.
+
+[Your score just went up by 1 point. The total is now 66 out of 100.]
+
+>read cardboard
+The slip of cardboard seems to have been used as a bookmark. A stanza of poetry is typed on one side. The other side is covered with some kind of diagram.
+
+>read poem
+It’s a send-up of a famous Emerson poem.
+                                             From this crude lab that spawned a dud,     Their necks to Truman’s axe uncurled,       Lo, the embattled savants stood             And fired the flop heard ’round the world.                                                         -- Los Alamos ditty, circa 1945                                             
+>read diagram
+The diagram is a meaningless network of intersecting lines. The legend "RD=POS BL=DET ST=INF WH=GND" is scribbled across the bottom.
+
+[Your score just went up by 3 points. The total is now 69 out of 100.]
+
+>drop book
+Dropped.
+
+>drop cardboard
+Dropped.
+
+The lemming in the cage washes its face with its paws.
+
+>take lantern
+You take the lantern.
+
+>look
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+>examine enclosure
+The enclosure is a central junction for the forest of cables connected to the sphere. An access panel on the side is closed.
+
+>open access panel;
+[You don’t need to use the word "panel;" to complete this story.]
+
+>open access panel
+You pry at the access panel with your fingers. But the screws hold it fast.
+
+>save
+Save to file: 
+> save_260726_01.sav
+[Saving to save_260726_01.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>out
+[Which way do you want to go out?]
+
+>look
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+>turn on light
+Click. The lantern emits a warm, yellow beam.
+
+>look
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+An open white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+>save
+Save to file: 
+> save_260726_02.sav
+[Saving to save_260726_02.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>e
+Bang! The door slams shut at your approach.
+                         Time isn’t holding us.  Time isn’t after us.    Same as it ever was,    Same as it ever was.                                    -- David Byrne                         
+>look
+Shack
+
+You’re in a metal shack, barely twelve feet square. The oak floor is littered with discarded bits of rope, pulleys and other hardware. A dark light bulb hangs from the ceiling; harsh light streams in through an exit in the west wall.
+
+A five-foot sphere rests on a bracket in the middle of the floor. Its surface is studded with bolts and crossed with electrical cables, all converging in a boxlike enclosure nearby.
+
+A closed white door is set into the east wall.
+
+You see a slip of cardboard, a book and a burial shroud here.
+
+The lemming in the cage blinks at you.
+
+>save
+Save to file: 
+> save_260726_03.sav
+[Saving to save_260726_03.sav]
+
+[SAVE completed.]
+                                                                                Shack
+>w
+Tower Platform
+
+A metal rail is all that stands between you and a hundred-foot drop.
+
+Miles of barren desert lie below, gray and still in the gathering dawn. Black roads radiate outward like the hands of a great clock.
+
+This narrow platform opens east into a metal shack. A searchlight on the southwest horizon floods the platform in a raw white glare. A ladder is sticking up over the platform’s edge.
+     Tower Platform
+>d
+You clutch the topmost rung of the ladder with sweating palms. Fighting back vertigo, you begin to feel your way downward.
+
+At last your foot touches a flat surface.
+
+Tower Landing
+
+A spiderweb of steel rises from the desert floor below, tapering up to the platform fifty feet overhead. Thick ropes and cables dangle around the ladder that continues downward.
+
+The lantern’s light is getting dimmer.
+
+The lemming in the cage sniffs the air inquisitively.
+              Tower Landing
+>d
+You step back onto the ladder and inch yourself downward.
+
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+
+A familiar roadrunner is eyeing you from its perch on the box’s lid. The ruby in its beak gleams in the early dawn.
+
+With a skillful toss, the roadrunner deposits the ruby on the box. Then it leaps off and scampers eagerly around your feet. If you didn’t know better, you’d swear it was glad to see you.
+             Base of Tower
+>take ruby
+You take the ruby off the box.
+
+[Your score just went up by 1 point. The total is now 70 out of 100.]
+
+The roadrunner scampers around your feet.
+
+>put ruby in red shoe
+[This story doesn’t recognize the word "shoe."]
+
+>put ruby in red boot
+You press the ruby into the toe of the red boot. As you watch, the red leather closes around the jewel and absorbs it like melting wax.
+
+A shudder of ecstasy ripples up and down the length of the boot. It begins to glow with raw energy, brighter and brighter, until you shield your eyes from the glare.
+
+When you peek again, a tiny pair of wings has sprouted out of the heel.
+
+[Your score just went up by 1 point. The total is now 71 out of 100.]
+
+The lemming in the cage trembles with agitation.
+
+>look
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner scratches impatiently on the ground.
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+
+>feed roadrunner
+[with the bag of crumbs]
+
+You put the bag of crumbs on the ground beside the roadrunner.
+
+The roadrunner begins to peck at the crumbs in the bag.
+
+The lantern’s light is quite dim now.
+
+>turn lantern off
+You turn off the lantern’s switch.
+
+The roadrunner pecks contentedly at the crumbs in the bag.
+
+>save
+Save to file: 
+> save_260726_04.sav
+[Saving to save_260726_04.sav]
+
+[SAVE completed.]
+                                                                                Base of Tower
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+Tower Landing
+             Tower Landing
+>u
+You tighten your grip on the ladder.
+
+Tower Platform
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 71 points out of 100, in 435 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260726_04.sav
+[Restoring from save_260726_04.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner gobbles down the crumbs in the bag.
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+
+There’s a bag of crumbs here.
+Base of Tower
+>u then u then w
+You grasp the rungs of the ladder and pull yourself upward.
+
+Tower Landing
+
+You tighten your grip on the ladder.
+
+Tower Platform
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 71 points out of 100, in 435 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >restore
+Restore from file: 
+> save_260726_04.sav
+[Restoring from save_260726_04.sav]
+
+[RESTORE completed.]
+                                                                                
+Base of Tower
+
+A steel tower rises overhead, black against the cloudy sky. Your eyes follow the tapered frame up the ladder, past dangling ropes and cables, to the platform at its summit.
+
+Paved roads and instrument lines lead off into the surrounding desert.
+
+The roadrunner gobbles down the crumbs in the bag.
+
+A closed box, locked with a steel padlock, is lying across the ground nearby.
+
+There’s a bag of crumbs here.
+Base of Tower
+>u
+You grasp the rungs of the ladder and pull yourself upward.
+
+Tower Landing
+             Tower Landing
+>u
+You tighten your grip on the ladder.
+
+Tower Platform
+
+A faint rumble begins to drift across the desert. You peer between the girders to scan the horizon.
+
+Headlights. Lots of them, converging on the tower from several directions at once, and just minutes away!
+
+White with panic, you scramble down the ladder as fast as you can. But your boots slip out from under you about ten rungs from the bottom; and you regain consciousness just as seventeen jeeps screech to a halt around the tower.
+
+Within moments you’re surrounded by a dozen MPs, armed and trigger-happy. They answer your polite explanations with curt accusations, punctuated by a few well-placed kicks.
+
+Eventually you’re dragged off to meet somebody they call the Lieutenant, who’ll deal with you, you’re promised, right after a very important test is concluded. But the Lieutenant never appears. Minutes later, he’s obliterated by a multigigaton atomic blast, along with much of the state of New Mexico.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             The RiverThe River
+
+You’re on a lifeless strip of sand beside a great river. The water is unnaturally dark and still; ribbons of mist coil across its surface like ghostly fingers, obscuring what lies beyond.
+
+As you peer across the river you notice a lone vessel gliding out of the fog. You can make out a dark oarsman at the stern.
+
+The oarsman guides his dory to a soundless landing. Something in the way he crooks his skeletal finger compels you to board. You surrender a silver coin you didn’t know you had, take a seat and wait patiently for your first glimpse of the opposite shore.
+
+[Your score is 71 points out of 100, in 435 moves. This gives you the rank of Historian.]
+
+Do you want to restart the story, restore a saved position, or quit?
+
+[Type RESTART, RESTORE or QUIT.] >quit
+

@@ -1118,6 +1118,9 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 | `wt91.sav` | transcript41.txt | 111 | Behind the Shed | 540 | Yes |
 | `wt92.sav` | transcript41.txt | 317 | Jeep | 564 | Yes |
 | `wt93.sav` | transcript41.txt | 578 | Base of Tower | 579 | Yes |
+| `save_260717_01.sav` | transcript_260717_01.txt | 1200 | Desert | 549 | Yes |
+| `save_260717_02.sav` | transcript_260717_01.txt | 1283 | Desert | 557 | Yes |
+| `save_260717_03.sav` | transcript_260717_01.txt | 1339 | Outside Blockhouse | 562 | Yes |
 | `save_260718_01.sav` | transcript_260718_01.txt | 288 | Tower Landing | 463 | Yes |
 | `save_260718_02.sav` | transcript_260718_01.txt | 387 | Base of Tower | 466 | Yes |
 | `save_260718_03.sav` | transcript_260718_01.txt | 636 | Front Deck | 499 | Yes |
@@ -1126,6 +1129,19 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 | `save_260718_06.sav` | transcript_260718_01.txt | 982 | Behind the Shed | 548 | Yes |
 | `save_260718_07.sav` | transcript_260718_01.txt | 1055 | Base of Tower | 560 | Yes |
 | `save_260718_08.sav` | transcript_260718_01.txt | 1358 | Jeep | 585 | Yes |
+| `save_260718_09.sav` | transcript_260718_02.txt | 110 | Jeep | 569 | Yes |
+| `save_260718_10.sav` | transcript_260718_02.txt | 158 | Base of Tower | 576 | Yes |
+| `save_260719_01.sav` | transcript_260719_02.txt | 120 | Base of Tower | 563 | Yes |
+| `save_260719_02.sav` | transcript_260719_02.txt | 226 | Base of Tower | 569 | Yes |
+| `save_260719_03.sav` | transcript_260719_02.txt | 312 | Base of Tower | 571 | Yes |
+| `save_260719_04.sav` | transcript_260719_05.txt | 302 | Shack | 440 | Yes |
+| `save_260720_01.sav` | transcript_260720_01.txt | 71 | Outside Blockhouse | 564 | Yes |
+| `save_260720_02.sav` | transcript_260720_01.txt | 226 | Outside Blockhouse | 575 | Yes |
+| `save_260725_01.sav` | transcript_260725_01.txt | 290 | Base of Tower | 580 | Yes |
+| `save_260726_01.sav` | transcript_260726_01.txt | 136 | Shack | 459 | Yes |
+| `save_260726_02.sav` | transcript_260726_01.txt | 171 | Shack | 463 | Yes |
+| `save_260726_03.sav` | transcript_260726_01.txt | 194 | Shack | 465 | Yes |
+| `save_260726_04.sav` | transcript_260726_01.txt | 284 | Base of Tower | 474 | Yes |
 
 ### `wt1.sav`
 
@@ -18583,6 +18599,1689 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 578. open box
 579. examine control panel
 
+### `save_260717_01.sav`
+
+549 commands, ending at **Desert** (transcript_260717_01.txt:1200):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop lantern
+444. read book
+445. take book
+446. read book
+447. take cardboard
+448. read cardboard
+449. read poem
+450. drop book
+451. drop cardboard
+452. take lantern
+453. w
+454. d
+455. d
+456. feed roadrunner
+457. take ruby
+458. put ruby in red boot
+459. se
+460. e
+461. w
+462. se
+463. e
+464. e
+465. drop all
+466. take lantern
+467. se
+468. u
+469. take all
+470. turn lantern on
+471. i
+472. turn lantern on
+473. take all
+474. d
+475. take all
+476. turn lantern off
+477. u
+478. s
+479. d
+480. ne
+481. u
+482. nw
+483. take all
+484. i
+485. drop shroud
+486. take walkie
+487. score
+488. sw
+489. u
+490. open right door
+491. enter right door
+492. n
+493. close door
+494. turn lantern on
+495. open cage
+496. open door
+497. s
+498. turn lantern off
+499. move paper
+500. take screwdriver
+501. s
+502. w
+503. take knife
+504. i
+505. drop cage
+506. wear binoculars
+507. take knife
+508. w
+509. s
+510. d
+511. w
+512. open outer door
+513. w
+514. d
+515. d
+516. look
+517. u
+518. look
+519. s
+520. w
+521. open iron gate
+522. w
+523. sw
+524. n
+525. nw
+526. w
+527. w
+528. sw
+529. sw
+530. se
+531. se
+532. s
+533. nw
+534. nw
+535. nw
+536. wait
+537. wait
+538. wait
+539. wait
+540. wait
+541. wait
+542. wait
+543. wait
+544. wait
+545. wait
+546. wait
+547. wait
+548. wait
+549. wait
+
+### `save_260717_02.sav`
+
+557 commands, ending at **Desert** (transcript_260717_01.txt:1283):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop lantern
+444. read book
+445. take book
+446. read book
+447. take cardboard
+448. read cardboard
+449. read poem
+450. drop book
+451. drop cardboard
+452. take lantern
+453. w
+454. d
+455. d
+456. feed roadrunner
+457. take ruby
+458. put ruby in red boot
+459. se
+460. e
+461. w
+462. se
+463. e
+464. e
+465. drop all
+466. take lantern
+467. se
+468. u
+469. take all
+470. turn lantern on
+471. i
+472. turn lantern on
+473. take all
+474. d
+475. take all
+476. turn lantern off
+477. u
+478. s
+479. d
+480. ne
+481. u
+482. nw
+483. take all
+484. i
+485. drop shroud
+486. take walkie
+487. score
+488. sw
+489. u
+490. open right door
+491. enter right door
+492. n
+493. close door
+494. turn lantern on
+495. open cage
+496. open door
+497. s
+498. turn lantern off
+499. move paper
+500. take screwdriver
+501. s
+502. w
+503. take knife
+504. i
+505. drop cage
+506. wear binoculars
+507. take knife
+508. w
+509. s
+510. d
+511. w
+512. open outer door
+513. w
+514. d
+515. d
+516. look
+517. u
+518. look
+519. s
+520. w
+521. open iron gate
+522. w
+523. sw
+524. n
+525. nw
+526. w
+527. w
+528. sw
+529. sw
+530. se
+531. se
+532. s
+533. nw
+534. nw
+535. nw
+536. wait
+537. wait
+538. wait
+539. wait
+540. wait
+541. wait
+542. wait
+543. wait
+544. wait
+545. wait
+546. wait
+547. wait
+548. wait
+549. wait
+550. se
+551. nw
+552. se
+553. nw
+554. se
+555. nw
+556. se
+557. nw
+
+### `save_260717_03.sav`
+
+562 commands, ending at **Outside Blockhouse** (transcript_260717_01.txt:1339):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop lantern
+444. read book
+445. take book
+446. read book
+447. take cardboard
+448. read cardboard
+449. read poem
+450. drop book
+451. drop cardboard
+452. take lantern
+453. w
+454. d
+455. d
+456. feed roadrunner
+457. take ruby
+458. put ruby in red boot
+459. se
+460. e
+461. w
+462. se
+463. e
+464. e
+465. drop all
+466. take lantern
+467. se
+468. u
+469. take all
+470. turn lantern on
+471. i
+472. turn lantern on
+473. take all
+474. d
+475. take all
+476. turn lantern off
+477. u
+478. s
+479. d
+480. ne
+481. u
+482. nw
+483. take all
+484. i
+485. drop shroud
+486. take walkie
+487. score
+488. sw
+489. u
+490. open right door
+491. enter right door
+492. n
+493. close door
+494. turn lantern on
+495. open cage
+496. open door
+497. s
+498. turn lantern off
+499. move paper
+500. take screwdriver
+501. s
+502. w
+503. take knife
+504. i
+505. drop cage
+506. wear binoculars
+507. take knife
+508. w
+509. s
+510. d
+511. w
+512. open outer door
+513. w
+514. d
+515. d
+516. look
+517. u
+518. look
+519. s
+520. w
+521. open iron gate
+522. w
+523. sw
+524. n
+525. nw
+526. w
+527. w
+528. sw
+529. sw
+530. se
+531. se
+532. s
+533. nw
+534. nw
+535. nw
+536. wait
+537. wait
+538. wait
+539. wait
+540. wait
+541. wait
+542. wait
+543. wait
+544. wait
+545. wait
+546. wait
+547. wait
+548. wait
+549. wait
+550. se
+551. nw
+552. se
+553. nw
+554. se
+555. nw
+556. se
+557. nw
+558. se
+559. nw
+560. se
+561. nw
+562. se
+
 ### `save_260718_01.sav`
 
 463 commands, ending at **Tower Landing** (transcript_260718_01.txt:288):
@@ -22793,6 +24492,6944 @@ For every `.sav` file these transcripts have evidence for, the full sequence of 
 583. toggle walkie
 584. turn walkie on
 585. score
+
+### `save_260718_09.sav`
+
+569 commands, ending at **Jeep** (transcript_260718_02.txt:110):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. nw
+562. nw
+563. nw
+564. enter jeep
+565. examine radio
+566. examine radio dial
+567. take wallet
+568. set walkie slider to 56
+569. set walkie to 56
+
+### `save_260718_10.sav`
+
+576 commands, ending at **Base of Tower** (transcript_260718_02.txt:158):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. nw
+562. nw
+563. nw
+564. enter jeep
+565. examine radio
+566. examine radio dial
+567. take wallet
+568. set walkie slider to 56
+569. set walkie to 56
+570. raise antenna
+571. turn walkie on
+572. se
+573. exit jeep
+574. se
+575. se
+576. se
+
+### `save_260719_01.sav`
+
+563 commands, ending at **Base of Tower** (transcript_260719_02.txt:120):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. wait
+562. wait
+563. wait
+
+### `save_260719_02.sav`
+
+569 commands, ending at **Base of Tower** (transcript_260719_02.txt:226):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. wait
+562. wait
+563. wait
+564. wait
+565. wait
+566. wait
+567. wait
+568. wait
+569. wait
+
+### `save_260719_03.sav`
+
+571 commands, ending at **Base of Tower** (transcript_260719_02.txt:312):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. wait
+562. wait
+563. wait
+564. wait
+565. wait
+566. wait
+567. wait
+568. wait
+569. wait
+570. wait
+571. wait
+
+### `save_260719_04.sav`
+
+440 commands, ending at **Shack** (transcript_260719_05.txt:302):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. se
+435. wait
+436. wait
+437. enter dory
+438. give silver coin to oarsman
+439. s
+440. enter door
+
+### `save_260720_01.sav`
+
+564 commands, ending at **Outside Blockhouse** (transcript_260720_01.txt:71):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. sw
+562. sw
+563. sw
+564. sw
+
+### `save_260720_02.sav`
+
+575 commands, ending at **Outside Blockhouse** (transcript_260720_01.txt:226):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. sw
+562. sw
+563. sw
+564. sw
+565. nw
+566. wait
+567. wait
+568. waot
+569. wait
+570. wait
+571. wait
+572. look
+573. se
+574. nw
+575. se
+
+### `save_260725_01.sav`
+
+580 commands, ending at **Base of Tower** (transcript_260725_01.txt:290):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. i
+435. se
+436. wait
+437. wait
+438. enter dory
+439. give silver coin to oarsman
+440. s
+441. enter door
+442. take book
+443. drop shroud
+444. i
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. read book
+450. take cardboard
+451. read cardboard
+452. read poem
+453. read diagram
+454. drop book
+455. drop cardboard
+456. take lantern
+457. look
+458. take all
+459. drop cardboard
+460. w
+461. u
+462. d
+463. look
+464. d
+465. take ruby
+466. put ruby in red boot
+467. read watch
+468. se
+469. se
+470. read watch
+471. e
+472. e
+473. drop all
+474. take lantern
+475. turn lantern on
+476. u
+477. se
+478. u
+479. take binoculars
+480. d
+481. take all
+482. u
+483. s
+484. turn lantern off
+485. look
+486. ne
+487. w
+488. e
+489. d
+490. ne
+491. nw
+492. wear binoculars
+493. take all
+494. turn lantern off
+495. w
+496. sw
+497. look
+498. s
+499. u
+500. open right door
+501. enter right door
+502. n
+503. close door
+504. turn lantern on
+505. open cage
+506. open door
+507. s
+508. move paper
+509. take screwdriver
+510. s
+511. w
+512. take knife
+513. e
+514. d
+515. w
+516. w
+517. open outer door
+518. w
+519. d
+520. examine walls
+521. u
+522. n
+523. e
+524. open screen door
+525. e
+526. examine map
+527. n
+528. examine sink
+529. s
+530. e
+531. w
+532. w
+533. out
+534. open iron gate
+535. out
+536. sw
+537. w
+538. s
+539. s
+540. examine thin man
+541. examine bunker with binoculars
+542. look
+543. ask roadrunner to get steel key
+544. take key
+545. i
+546. put knife in pocket
+547. put screwdriver in pocket
+548. take key
+549. score
+550. n
+551. n
+552. n
+553. n
+554. unlock padlock with key
+555. remove padlock
+556. open box
+557. i
+558. drop padlock
+559. look
+560. examine control panel
+561. nw
+562. nw
+563. nw
+564. enter jeep
+565. examine radio dial
+566. exit jeep
+567. se
+568. se
+569. se
+570. turn walker slider to 67
+571. turn slider to 67
+572. raise antenna
+573. turn walkie on
+574. listen
+575. press talk button
+576. press walkie button
+577. examine walkie
+578. press orange button
+579. press orange button
+580. yes
+
+### `save_260726_01.sav`
+
+459 commands, ending at **Shack** (transcript_260726_01.txt:136):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. se
+435. wait
+436. wait
+437. enter dory
+438. give silver coin to oarsman
+439. s
+440. enter door
+441. i
+442. score
+443. take book
+444. drop shroud
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. take cardboard
+450. read cardboard
+451. read poem
+452. read diagram
+453. drop book
+454. drop cardboard
+455. take lantern
+456. look
+457. examine enclosure
+458. open access panel;
+459. open access panel
+
+### `save_260726_02.sav`
+
+463 commands, ending at **Shack** (transcript_260726_01.txt:171):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. se
+435. wait
+436. wait
+437. enter dory
+438. give silver coin to oarsman
+439. s
+440. enter door
+441. i
+442. score
+443. take book
+444. drop shroud
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. take cardboard
+450. read cardboard
+451. read poem
+452. read diagram
+453. drop book
+454. drop cardboard
+455. take lantern
+456. look
+457. examine enclosure
+458. open access panel;
+459. open access panel
+460. out
+461. look
+462. turn on light
+463. look
+
+### `save_260726_03.sav`
+
+465 commands, ending at **Shack** (transcript_260726_01.txt:194):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. se
+435. wait
+436. wait
+437. enter dory
+438. give silver coin to oarsman
+439. s
+440. enter door
+441. i
+442. score
+443. take book
+444. drop shroud
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. take cardboard
+450. read cardboard
+451. read poem
+452. read diagram
+453. drop book
+454. drop cardboard
+455. take lantern
+456. look
+457. examine enclosure
+458. open access panel;
+459. open access panel
+460. out
+461. look
+462. turn on light
+463. look
+464. e
+465. look
+
+### `save_260726_04.sav`
+
+474 commands, ending at **Base of Tower** (transcript_260726_01.txt:284):
+
+1. n
+2. buy bag
+3. take bag and change
+4. feed birds
+5. take ruby
+6. se
+7. examine sundial
+8. unscrew gnomon
+9. take gnomon
+10. s
+11. se
+12. take ball
+13. nw
+14. n
+15. examine toy boats
+16. take paper bird
+17. unfold bird
+18. read bird
+19. read watch
+20. nw
+21. push pram e
+22. push pram e
+23. look
+24. throw ball at umbrella
+25. take umbrella
+26. push pram s
+27. read sign
+28. open pram
+29. enter pram
+30. open umbrella
+31. take all
+32. e
+33. look
+34. enter door
+35. i
+36. n
+37. e
+38. e
+39. sw
+40. ne
+41. nw
+42. take log
+43. take splinter
+44. se
+45. sw
+46. e
+47. n
+48. u
+49. take axe
+50. d
+51. s
+52. d
+53. e
+54. nw
+55. n
+56. u
+57. u
+58. screw gnomon into sundial
+59. d
+60. d
+61. s
+62. sw
+63. e
+64. s
+65. u
+66. s
+67. d
+68. n
+69. u
+70. n
+71. d
+72. n
+73. u
+74. s
+75. d
+76. e
+77. nw
+78. n
+79. i
+80. drop all
+81. take umbrella
+82. take splinter
+83. w
+84. e
+85. w
+86. w
+87. u
+88. n
+89. n
+90. take bones
+91. take skeleton key
+92. s
+93. put key in hole
+94. turn key
+95. d
+96. throw umbrella at icile
+97. throw umbrella at icicle
+98. take all
+99. e
+100. e
+101. e
+102. u
+103. u
+104. d
+105. d
+106. e
+107. ne
+108. d
+109. put icicle on lump
+110. take lump
+111. u
+112. sw
+113. w
+114. drop lump
+115. drop umbrella
+116. u
+117. u
+118. raise lever
+119. move ring to 3
+120. lower lever
+121. d
+122. d
+123. i
+124. w
+125. w
+126. u
+127. n
+128. n
+129. enter door
+130. take all
+131. w
+132. take walkie
+133. examine walkie
+134. examine numbered slider
+135. turn lantern on
+136. drop lantern
+137. w
+138. put splint in crevice
+139. put splinter in crevice
+140. take skink
+141. put skink in pocket
+142. look
+143. e
+144. take lantern
+145. e
+146. e
+147. s
+148. turn key
+149. d
+150. e
+151. e
+152. e
+153. turn lantern off
+154. drop lantern
+155. drop walkie
+156. u
+157. u
+158. raise lever
+159. turn ring to 2
+160. lower lever
+161. d
+162. d
+163. take lump
+164. take umbrella
+165. nw
+166. n
+167. enter dish
+168. wait
+169. enter dish
+170. s
+171. sw
+172. enter door
+173. examine moon
+174. take skink
+175. kill skink
+176. look
+177. wait
+178. burst bubble with umbrella
+179. score
+180. i
+181. put dead skink in pocket
+182. e
+183. e
+184. drop umbrella
+185. i
+186. u
+187. u
+188. raise lever
+189. turn ring to 4
+190. lower lever
+191. d
+192. d
+193. take walkie
+194. take axe
+195. ne
+196. w
+197. cut tree with axe
+198. push tree over chasm
+199. n
+200. enter door
+201. d
+202. open box
+203. toggle switch
+204. press toggle switch
+205. press red button
+206. s
+207. wait
+208. set slider to 103
+209. nw
+210. look
+211. wait
+212. wait
+213. wait
+214. wait
+215. wait
+216. wait
+217. wait
+218. wait
+219. ask dolphin to get coconut
+220. take coconut
+221. se
+222. in
+223. u
+224. out
+225. enter door
+226. s
+227. ne
+228. e
+229. open front door
+230. e
+231. read book
+232. OPEN FRONT DOOR
+233. E
+234. READ BOOK
+235. read book
+236. E
+237. READ BOOK
+238. READ BOOK
+239. read book
+240. READ BOOK
+241. READ BOOK
+242. READ BOOK
+243. read book
+244. READ BOOK
+245. READ BOOK
+246. READ BOOK
+247. read book
+248. READ BOOK
+249. READ BOOK
+250. READ BOOK
+251. wait
+252. wait
+253. wait
+254. wait
+255. wait
+256. wait
+257. wait
+258. wait
+259. wait
+260. e
+261. open back door
+262. e
+263. dig in refuse
+264. take garlic
+265. w
+266. read map
+267. i
+268. open coconut with axe
+269. i
+270. drop coconut
+271. cut coconut with axe
+272. take cracked coconut
+273. pour coconut milk into cauldron
+274. w
+275. se
+276. w
+277. put hand in hive
+278. put hand in hive
+279. sw
+280. nw
+281. e
+282. ne
+283. e
+284. put honey in cauldron
+285. put hand in cauldron
+286. put skink in cauldron
+287. take skink
+288. put skink in cauldron
+289. i
+290. drop garlic
+291. look
+292. take cage
+293. open cage
+294. w
+295. sw
+296. w
+297. se
+298. u
+299. u
+300. raise lever
+301. move ring to 5
+302. lower lever
+303. d
+304. d
+305. ne
+306. w
+307. ne
+308. e
+309. e
+310. e
+311. look
+312. enter door
+313. enter white door
+314. look
+315. d
+316. ne
+317. ne
+318. examine fissure
+319. take lemming
+320. i
+321. drop coconut
+322. take lemming
+323. put lemming in cage
+324. close cage
+325. look
+326. sw
+327. sw
+328. u
+329. enter door
+330. w
+331. w
+332. sw
+333. e
+334. sw
+335. i
+336. drop all
+337. take paper
+338. take umbrella
+339. u
+340. u
+341. raise lever
+342. move dial to 6
+343. move ring to 6
+344. lower lever
+345. d
+346. d
+347. i
+348. e
+349. e
+350. enter door
+351. open umbrella
+352. take all
+353. look
+354. wait
+355. look
+356. give umbrella to girl
+357. d
+358. take spade
+359. give paper to girl
+360. w
+361. enter bird
+362. enter door
+363. i
+364. w
+365. w
+366. w
+367. w
+368. n
+369. look
+370. open crypt with spade
+371. examine body
+372. take all
+373. exmine mouth
+374. look in mouth
+375. take coin
+376. i
+377. wear shroud
+378. drop spade
+379. i
+380. s
+381. e
+382. e
+383. u
+384. u
+385. raise lever
+386. move ring to 7
+387. lower lever
+388. d
+389. d
+390. take walkie
+391. take crumbs
+392. take cage
+393. i
+394. drop bandage
+395. examine red boot
+396. examine recess
+397. open recess
+398. examine green boot
+399. examine recess
+400. drop boots
+401. i
+402. take cage
+403. look
+404. i
+405. take green boot
+406. wear green boot
+407. take red boot
+408. wear red boot
+409. i
+410. look
+411. take lantern
+412. ne
+413. w
+414. ne
+415. e
+416. take garlic
+417. w
+418. drop lantern
+419. e
+420. take lantern
+421. take garlic
+422. put garlic in cauldron
+423. w
+424. wait
+425. e
+426. look in cauldron
+427. take emerald
+428. put emerald in green boot
+429. w
+430. take lantern
+431. sw
+432. w
+433. se
+434. se
+435. wait
+436. wait
+437. enter dory
+438. give silver coin to oarsman
+439. s
+440. enter door
+441. i
+442. score
+443. take book
+444. drop shroud
+445. take book
+446. drop lantern
+447. take book
+448. read book
+449. take cardboard
+450. read cardboard
+451. read poem
+452. read diagram
+453. drop book
+454. drop cardboard
+455. take lantern
+456. look
+457. examine enclosure
+458. open access panel;
+459. open access panel
+460. out
+461. look
+462. turn on light
+463. look
+464. e
+465. look
+466. w
+467. d
+468. d
+469. take ruby
+470. put ruby in red shoe
+471. put ruby in red boot
+472. look
+473. feed roadrunner
+474. turn lantern off
+
+## Unresolved branch in transcript_260719_04.txt (no matching predecessor location found)
+
+| Save file | Source transcript | Line | Location | Commands | Reachable |
+|---|---|---|---|---|---|
 
 ## Unreachable saves
 
