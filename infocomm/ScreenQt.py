@@ -12,12 +12,20 @@ from PySide6.QtWidgets import (
     QVBoxLayout, QHBoxLayout, QTextEdit, QPlainTextEdit, QListWidget,
     QTableWidget, QTableWidgetItem, QTreeWidget, QTreeWidgetItem,
     QPushButton, QFileDialog, QLabel, QLineEdit, QTextBrowser,
-    QAbstractItemView, QCheckBox,
+    QAbstractItemView, QCheckBox, QProxyStyle, QStyle,
 )
 from PySide6.QtCore  import Qt, QTimer, QThread, QObject, QEvent
 from PySide6.QtGui   import QFont, QFontMetrics, QPainter, QColor
 
 from ScreenBase import ScreenBase
+
+
+class _NoAltMenuStyle(QProxyStyle):
+    """Default style, minus Alt-key navigation of the menu bar."""
+    def styleHint(self, hint, option=None, widget=None, returnData=None):
+        if hint == QStyle.StyleHint.SH_MenuBar_AltKeyNavigation:
+            return 0
+        return super().styleHint(hint, option, widget, returnData)
 from ScreenGrid import ScreenGrid, ROWS, COLS, STYLE_REVERSE, STYLE_BOLD, STYLE_EMPHASIS, format_status_bar
 
 # How long the run loop executes instructions before yielding to the Qt event loop.
@@ -766,6 +774,10 @@ class ZMachineScreen(ScreenBase):
     def __init__(self):
         super().__init__()
         self.app            = QApplication.instance() or QApplication(sys.argv)
+        # A lone Alt press/release (including the Alt of Alt+Tab) would otherwise
+        # put the menu bar into keyboard mode, so typing goes to the menus and
+        # the game looks frozen.  The menus stay usable with the mouse.
+        self.app.setStyle(_NoAltMenuStyle())
         self.main_window    = None
         self.terminal       = None
         self.debug_window   = None
@@ -833,6 +845,23 @@ class ZMachineScreen(ScreenBase):
             self.trinity_clock_window.show()
 
         self.terminal.setFocus()
+
+        # Keep the keyboard on the game.  Qt doesn't always hand focus back to
+        # the text area when you return from another app, and a click on the
+        # black margin around it (rather than on the text) didn't take focus
+        # either, so typing silently went nowhere.
+        terminal = self.terminal
+        class _GameFocus(QObject):
+            def eventFilter(self, obj, event):
+                if event.type() in (QEvent.Type.WindowActivate,
+                                    QEvent.Type.MouseButtonPress):
+                    terminal.setFocus()
+                return False  # let the event proceed normally
+
+        self._game_focus_filter = _GameFocus()
+        scroll.setFocusProxy(self.terminal)
+        for w in (self.main_window, scroll, scroll.viewport()):
+            w.installEventFilter(self._game_focus_filter)
 
         # When the main window is closed (X button), call app.quit() so that
         # all child/debug windows also close and aboutToQuit fires.

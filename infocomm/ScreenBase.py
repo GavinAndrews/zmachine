@@ -98,7 +98,9 @@ class ScreenBase(ABC):
         if self.transcript_file:
             return
         path = Utils.resolve_gameplay_path(path or 'transcript.txt', self.processor.gameplay_dir)
-        self.transcript_file = open(path, 'a', encoding='utf-8')
+        # Line-buffered so the transcript reaches disk as you play, and a crash
+        # or a killed window doesn't lose the session.
+        self.transcript_file = open(path, 'a', encoding='utf-8', buffering=1)
         self.stream2_active  = True
         self.print_str(f"\n[Transcript started: {path}]\n")
 
