@@ -117,17 +117,22 @@ class Quetzal:
                 for word in eval_data:
                     self.new_stack.push_word(word)
             else:
-                # BUG FIX 2: adjusted_pc goes back one byte so that ret() can
-                # call store() which re-reads the result variable byte from memory.
-                # Quetzal stores the return PC PAST the result variable byte,
-                # so we subtract 1 to point back at it.
-                adjusted_pc = frame_pc - 1
+                # BUG FIX 2: for a store-result frame, adjusted_pc goes back one
+                # byte so that ret() can call store() which re-reads the result
+                # variable byte from memory.  Quetzal stores the return PC PAST
+                # the result variable byte, so we subtract 1 to point back at it.
+                # A discard-result frame has no result byte, so its PC is used
+                # as is (and build_stks writes it unadjusted).
+                adjusted_pc = frame_pc if is_procedure else frame_pc - 1
 
                 self.new_stack.push_word(adjusted_pc >> 9)
                 self.new_stack.push_word(adjusted_pc & 0x1FF)
                 self.new_stack.push_fp()
 
-                call_type = 1 if is_procedure else 0
+                # Quetzal's "discard result" flag is a call_vn/call_1n/call_2n
+                # frame: call_type 2, whose ret() drops the value.  (call_type 1
+                # would push it onto the caller's eval stack and corrupt it.)
+                call_type = 2 if is_procedure else 0
                 # Reconstruct arg_count from supplied-args bitfield
                 arg_count = bin(arg_supplied).count('1')
                 self.new_stack.push_word(arg_count | (call_type << 12))

@@ -17,6 +17,7 @@ class _RestartRequested(Exception):
     pass
 
 import ZStrings
+from DictionaryTable import DictionaryTable
 from Utils import Utils
 import Processor
 from Quetzal import Quetzal
@@ -64,6 +65,7 @@ class Instructions:
         self._player_obj_num = None   # cached once confirmed (parent has a name)
         self._player_candidates = None  # cached list of all player-named objects
         self._last_save_path = None   # path of the most recent successful save, for restore's '!'
+        self._current_window = 0      # window last selected by set_window (0 = lower, 1 = upper)
 
         if self.check_trace:
             self.trace_file = TraceFile("C:\\Users\\Gavin\\Documents\\Projects\\software\\infocom\\linux_trace_trinity_1.txt")
@@ -78,7 +80,7 @@ class Instructions:
             self.instruction_restore,       # 6
             self.instruction_restart,       # 7
             self.instruction_ret_popped,    # 8
-            self.instruction_pop,           # 9  pop (V1-4)
+            self.instruction_pop_or_catch,  # 9  pop (V1-4) / catch (V5+)
             self.instruction_quit,          # 10
             self.instruction_new_line,      # 11
             self.instruction_show_status,   # 12 no-op in V4
@@ -103,7 +105,7 @@ class Instructions:
             self.instruction_jump,          # 12
             self.instruction_print_paddr,   # 13
             self.instruction_load,          # 14
-            self.instruction_not,           # 15 not (V1-4)
+            self.instruction_not_or_call_1n,  # 15 not (V1-4) / call_1n (V5+)
         ]
 
         self.op2_functions = [
@@ -133,9 +135,9 @@ class Instructions:
             self.instruction_div,               # 23
             self.instruction_mod,               # 24
             self.instruction_call_2s,           # 25 call_2s (V4+)
-            self.unimplemented,                 # 26 call_2n (V5+)
+            self.instruction_call_2n,           # 26 call_2n (V5+)
             self.instruction_set_colour,        # 27 set_colour (V5+)
-            self.unimplemented,                 # 28 throw (V5+)
+            self.instruction_throw,             # 28 throw (V5+)
             self.unimplemented,                 # 29
             self.unimplemented,                 # 30
             self.unimplemented,                 # 31
@@ -166,19 +168,19 @@ class Instructions:
             self.instruction_sound_effect,      # 21 sound_effect
             self.instruction_read_char,         # 22 read_char (V4+)
             self.instruction_scan_table,        # 23 scan_table (V4+)
-            self.unimplemented,                 # 24 not (V5+)
+            self.instruction_not,               # 24 not (V5+)
             self.instruction_call_vn,           # 25 call_vn (V4+)
             self.instruction_call_vn2,          # 26 call_vn2 (V4+)
-            self.unimplemented,                 # 27 tokenise (V5+)
-            self.unimplemented,                 # 28 encode_text (V5+)
-            self.unimplemented,                 # 29 copy_table (V5+)
-            self.unimplemented,                 # 30 print_table (V5+)
+            self.instruction_tokenise,          # 27 tokenise (V5+)
+            self.instruction_encode_text,       # 28 encode_text (V5+)
+            self.instruction_copy_table,        # 29 copy_table (V5+)
+            self.instruction_print_table,       # 30 print_table (V5+)
             self.instruction_check_arg_count,   # 31 check_arg_count (V4+)
         ]
 
         self.ext_functions = [
-            self.unimplemented,                 # 0  save (V5+)
-            self.unimplemented,                 # 1  restore (V5+)
+            self.instruction_ext_save,          # 0  save (V5+)
+            self.instruction_ext_restore,       # 1  restore (V5+)
             self.instruction_log_shift,         # 2
             self.instruction_art_shift,         # 3
             self.instruction_set_font,          # 4
@@ -188,8 +190,8 @@ class Instructions:
             self.unimplemented,                 # 8  set_margins (V6)
             self.instruction_save_undo,         # 9
             self.instruction_restore_undo,      # 10
-            self.unimplemented,                 # 11 print_unicode
-            self.unimplemented,                 # 12 check_unicode
+            self.instruction_print_unicode,     # 11 print_unicode
+            self.instruction_check_unicode,     # 12 check_unicode
         ]
 
         self.all_functions = [
@@ -300,6 +302,53 @@ class Instructions:
     def instruction_call_vn2(self, args):
         if args[0] != 0:
             self.processor.call(args[0], args[1:], 2)  # 2 = void: discard return value
+
+    def instruction_call_2n(self, args):
+        if args[0] != 0:
+            self.processor.call(args[0], args[1:2], 2)
+
+    def instruction_call_1n(self, args):
+        if args[0] != 0:
+            self.processor.call(args[0], [], 2)
+
+    def instruction_not_or_call_1n(self, args):
+        """1OP:15 is `not` in V1-4 but `call_1n` in V5+."""
+        if self.processor.game_version >= 5:
+            self.instruction_call_1n(args)
+        else:
+            self.instruction_not(args)
+
+    def instruction_catch(self, args):
+        """catch (V5+): store a token for the current routine's frame.
+
+        A later throw with that token returns from this routine, unwinding any
+        routines called from it.  The frame count identifies the frame uniquely
+        while it is live, and survives undo/Quetzal restore (both rebuild
+        frame_count).
+        """
+        self.processor.store(self.processor.stack.frame_count)
+
+    def instruction_pop_or_catch(self, args):
+        """0OP:9 is `pop` in V1-4 but `catch` in V5+."""
+        if self.processor.game_version >= 5:
+            self.instruction_catch(args)
+        else:
+            self.instruction_pop(args)
+
+    def instruction_throw(self, args):
+        value, frame = args[0], args[1]
+        stack = self.processor.stack
+        if frame < 1 or frame > stack.frame_count:
+            raise RuntimeError(f"throw to a frame that is not live ({frame})")
+        # Discard every routine called (directly or not) from the catching one,
+        # then return from the catching routine itself as normal.
+        while stack.frame_count > frame:
+            stack.unmark_frame()
+            stack.pop_word()   # call type / arg count
+            stack.pop_fp()
+            stack.pop_word()   # return pc, low bits
+            stack.pop_word()   # return pc, high bits
+        self.processor.ret(value)
 
     ################################################################################################
     # Memory Instructions                                                                          #
@@ -659,10 +708,6 @@ class Instructions:
         else:
             text_start = text_addr + 1
 
-        separators = set(self.dictionary.get_seperators())
-        if ' ' not in separators:
-            separators.add(" ")
-
         while True:
             in_string = self._get_input_line(max_chars, time_tenths, time_routine)
             in_string = in_string.lower()
@@ -681,20 +726,24 @@ class Instructions:
         if self.map_file:
             self._map_prev_cmd = in_string  # stored; transition checked next turn
 
-        if len(in_string) > max_chars - 1:
-            in_string = in_string[:max_chars - 1]
+        # V1-4 buffers hold up to max_chars-1 characters plus a zero terminator;
+        # V5+ buffers hold up to max_chars characters, with the count in byte 1
+        # and no terminator.
+        v5 = self.processor.game_version >= 5
+        limit = max_chars if v5 else max_chars - 1
+        if len(in_string) > limit:
+            in_string = in_string[:limit]
 
         for index, c in enumerate(in_string):
             Utils.mwrite_byte(self.processor.memory, text_start + index, ord(c) & 0xFF)
-        Utils.mwrite_byte(self.processor.memory, text_start + len(in_string), 0)
+        if not v5:
+            Utils.mwrite_byte(self.processor.memory, text_start + len(in_string), 0)
 
         if self.processor.game_version >= 4:
             Utils.mwrite_byte(self.processor.memory, text_addr + 1, len(in_string))
 
         if parse_addr is not None and parse_addr != 0:
-            Utils.mwrite_byte(self.processor.memory, parse_addr + 1, 0)
-            if in_string.strip():
-                self._tokenise(in_string, parse_addr, separators)
+            self._tokenise(in_string, parse_addr, self.dictionary, False)
 
         if self.processor.game_version >= 5:
             self.processor.store(13)   # V5+ aread stores terminating character; V4 sread does not
@@ -993,10 +1042,11 @@ class Instructions:
         except Exception:
             return None
 
-    # Common short names Infocom games give the player object.
+    # Common short names Infocom games give the player object.  "(self object)"
+    # is the Inform library's default player object (selfobj), as in Adventure.
     _PLAYER_NAMES = frozenset({
         'yourself', 'you', 'self', 'me', 'adventurer', 'hero', 'cretin',
-        'player', 'i',
+        'player', 'i', '(self object)',
     })
 
     def _find_player_object(self, obj_count):
@@ -1153,36 +1203,43 @@ class Instructions:
         cb = (lambda: self.processor.call_and_run(time_routine, [])) if (time_tenths and time_routine) else None
         return self.screen.read_char(time_tenths, cb)
 
-    def _tokenise(self, in_string, parse_addr, separators):
-        """Parse in_string into words and write to the parse buffer according to Z-machine spec."""
-        max_tokens = Utils.mread_byte(self.processor.memory, parse_addr)
-        Utils.mwrite_byte(self.processor.memory, parse_addr + 1, 0)
+    def _tokenise(self, in_string, parse_addr, dictionary, skip_unknown):
+        """Split in_string into words and write the parse buffer (spec section 13.6).
 
-        # Tokenise input
+        Spaces separate words and are dropped; the dictionary's word separators
+        (typically '.' ',' '"') also end a word but are words in their own
+        right, so 'take lamp. north' yields four tokens.  With skip_unknown,
+        words not in the dictionary leave their parse-buffer slot untouched
+        (used by the tokenise opcode's flag).
+        """
+        memory = self.processor.memory
+        max_tokens = Utils.mread_byte(memory, parse_addr)
+        separators = set(dictionary.get_seperators())
+
         words = []
         current_word = ""
-        in_word = False
-
+        word_start = 0
         for i, c in enumerate(in_string):
-            if c in separators:
-                if in_word:
-                    words.append((current_word, i - len(current_word)))
-                    current_word = ""
-                    in_word = False
+            if c == ' ':
+                if current_word:
+                    words.append((current_word, word_start))
+                current_word = ""
+            elif c in separators:
+                if current_word:
+                    words.append((current_word, word_start))
+                current_word = ""
+                words.append((c, i))
             else:
+                if not current_word:
+                    word_start = i
                 current_word += c
-                in_word = True
-
-        if in_word:
-            words.append((current_word, len(in_string) - len(current_word)))
+        if current_word:
+            words.append((current_word, word_start))
 
         words = words[:max_tokens]
-
-        token_count = len(words)
-        Utils.mwrite_byte(self.processor.memory, parse_addr + 1, token_count)
+        Utils.mwrite_byte(memory, parse_addr + 1, len(words))
 
         token_data_start = parse_addr + 2
-        key_words = self.dictionary.dictionary_entry_key_words
         # Position in parse buffer counts from start of text_buf:
         # V1-3: text starts at byte 1, so offset = 1
         # V4+:  text starts at byte 2 (byte 1 is the length count), so offset = 2
@@ -1190,16 +1247,99 @@ class Instructions:
 
         for i, (word, start_pos) in enumerate(words):
             token_addr = token_data_start + (i * 4)
+            dict_addr = self._lookup_word(dictionary, word)
+            if dict_addr == 0 and skip_unknown:
+                continue
+            Utils.mwrite_word(memory, token_addr, dict_addr)
+            Utils.mwrite_byte(memory, token_addr + 2, len(word))
+            Utils.mwrite_byte(memory, token_addr + 3, start_pos + text_offset)
 
-            encoded_zstring = ZStrings.convertToEncodedWords(word, key_words)
+    def _lookup_word(self, dictionary, word):
+        """Dictionary address of word, or 0.  Handles unsorted (negative-count) user dictionaries."""
+        encoded = ZStrings.convertToEncodedWords(word, dictionary.dictionary_entry_key_words)
+        count = dictionary.get_word_count()
+        if count & 0x8000:
+            # A negative entry count marks an unsorted user dictionary: linear scan.
+            memory = self.processor.memory
+            for i in range(0x10000 - count):
+                addr = dictionary.dictionary_start + i * dictionary.entry_length
+                if all(Utils.mread_word(memory, addr + 2 * w) == encoded[w] for w in range(len(encoded))):
+                    return addr
+            return 0
+        dict_addr = dictionary.find_phrase(encoded)
+        return 0 if dict_addr is None else dict_addr
 
-            dict_addr = self.dictionary.find_phrase(encoded_zstring)
-            if dict_addr is None:
-                dict_addr = 0
+    def _read_text_buffer(self, text_addr):
+        """Text held in a text buffer: V5+ has the length in byte 1; V1-4 is zero-terminated from byte 1."""
+        memory = self.processor.memory
+        if self.processor.game_version >= 5:
+            length = Utils.mread_byte(memory, text_addr + 1)
+            return ''.join(chr(Utils.mread_byte(memory, text_addr + 2 + i)) for i in range(length))
+        out = []
+        addr = text_addr + 1
+        while Utils.mread_byte(memory, addr) != 0:
+            out.append(chr(Utils.mread_byte(memory, addr)))
+            addr += 1
+        return ''.join(out)
 
-            Utils.mwrite_word(self.processor.memory, token_addr, dict_addr)
-            Utils.mwrite_byte(self.processor.memory, token_addr + 2, len(word))
-            Utils.mwrite_byte(self.processor.memory, token_addr + 3, start_pos + text_offset)
+    def instruction_tokenise(self, args):
+        """tokenise text parse [dictionary flag] (V5+): lexical analysis of an existing text buffer."""
+        text_addr, parse_addr = args[0], args[1]
+        dict_addr = args[2] if len(args) > 2 else 0
+        skip_unknown = len(args) > 3 and args[3] != 0
+        if dict_addr == 0:
+            dictionary = self.dictionary
+        else:
+            dictionary = DictionaryTable(dict_addr, self.processor.memory, self.processor.abbreviation_table,
+                                         game_version=self.processor.game_version)
+        self._tokenise(self._read_text_buffer(text_addr), parse_addr, dictionary, skip_unknown)
+
+    def instruction_encode_text(self, args):
+        """encode_text zscii-text length from coded-text (V5+): dictionary-encode one word."""
+        text_addr, length, from_, coded_addr = args[0], args[1], args[2], args[3]
+        memory = self.processor.memory
+        word = ''.join(chr(Utils.mread_byte(memory, text_addr + from_ + i)) for i in range(length))
+        encoded = ZStrings.convertToEncodedWords(word, self.dictionary.dictionary_entry_key_words)
+        for i, w in enumerate(encoded):
+            Utils.mwrite_word(memory, coded_addr + 2 * i, w)
+
+    def instruction_copy_table(self, args):
+        """copy_table first second size (V5+).
+
+        second = 0 zeroes size bytes of first; a negative size forces a
+        forwards byte-by-byte copy (which may deliberately smear an
+        overlapping table); otherwise the copy is made as if through a
+        temporary buffer.
+        """
+        memory = self.processor.memory
+        first, second = args[0], args[1]
+        size = Utils.from_unsigned_word_to_signed_int(args[2])
+        n = abs(size)
+        if second == 0:
+            for i in range(n):
+                Utils.mwrite_byte(memory, first + i, 0)
+        elif size < 0:
+            for i in range(n):
+                Utils.mwrite_byte(memory, second + i, Utils.mread_byte(memory, first + i))
+        else:
+            memory[second:second + n] = memory[first:first + n]
+
+    def instruction_print_table(self, args):
+        """print_table zscii-text width [height skip] (V5+): print a rectangle of text."""
+        memory = self.processor.memory
+        text_addr, width = args[0], args[1]
+        height = args[2] if len(args) > 2 else 1
+        skip = args[3] if len(args) > 3 else 0
+        start_row, start_col = self.screen.get_cursor()
+        addr = text_addr
+        for row in range(height):
+            if row > 0:
+                if self._current_window == 1:
+                    self.screen.set_cursor(start_row + row, start_col)
+                else:
+                    self._print_str('\n')
+            self._print_str(''.join(chr(Utils.mread_byte(memory, addr + i)) for i in range(width)))
+            addr += width + skip
 
     def instruction_random(self, args):
         range_val = Utils.from_unsigned_word_to_signed_int(args[0])
@@ -1240,7 +1380,9 @@ class Instructions:
 
     def instruction_check_arg_count(self, args):
         arg_number = args[0]
-        details    = self.processor.stack.stack[self.processor.stack.fp - 4]
+        # The frame's details word (call type << 12 | locals << 8 | arg count)
+        # is the word fp points at; fp - n is local n.
+        details    = self.processor.stack.stack[self.processor.stack.fp]
         supplied   = details & 0x00FF
         self.processor.branch(arg_number <= supplied)
 
@@ -1327,6 +1469,7 @@ class Instructions:
         self.screen.split_window(args[0])
 
     def instruction_set_window(self, args):
+        self._current_window = args[0]
         self.screen.set_window(args[0])
 
     def instruction_erase_window(self, args):
@@ -1461,6 +1604,34 @@ class Instructions:
 
     def instruction_set_font(self, args):
         self.processor.store(1)
+
+    def instruction_ext_save(self, args):
+        """EXT:0 save (V5+).
+
+        With no operands this is an ordinary whole-game save (stores 0/1/2 like
+        V4's save).  The optional table/bytes/name form saves an auxiliary
+        memory region to a file; that is not supported, so it reports failure,
+        which the spec allows.
+        """
+        if args:
+            self.processor.store(0)
+            return
+        self.instruction_save(args)
+
+    def instruction_ext_restore(self, args):
+        if args:
+            self.processor.store(0)
+            return
+        self.instruction_restore(args)
+
+    def instruction_print_unicode(self, args):
+        code = args[0]
+        self._print_char('?' if 0xD800 <= code <= 0xDFFF else chr(code))
+
+    def instruction_check_unicode(self, args):
+        """check_unicode: bit 0 = can print.  Input of non-ZSCII characters isn't supported."""
+        code = args[0]
+        self.processor.store(1 if 0x20 <= code <= 0xFFFF and not 0xD800 <= code <= 0xDFFF else 0)
 
     def instruction_save_undo(self, args):
         import array as _array

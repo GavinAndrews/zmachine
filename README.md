@@ -14,3 +14,4 @@ https://github.com/heasm66/UnZ
 - [x] Enough instructions to kill troll
 - [x] Can read script file to get instructions
 - [x] Can compare to frotz trace
+- [x] V5 support: plays Adventure (Inform port, data/ADVENT.Z5)

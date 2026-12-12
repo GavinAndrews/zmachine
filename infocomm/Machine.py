@@ -45,6 +45,17 @@ def build_machine(game_path, screen, scripting=None, seed=None, gameplay_dir=Non
         memory[0x01] |= flags
         memory[0x1C] = 6          # interpreter number: IBM PC
         memory[0x1D] = ord('F')  # interpreter version letter
+        if game_version >= 5:
+            # Screen size in units (one unit per character cell) and font size.
+            memory[0x22], memory[0x23] = 0, 80   # width in units
+            memory[0x24], memory[0x25] = 0, 25   # height in units
+            memory[0x26] = 1                     # font width in units
+            memory[0x27] = 1                     # font height in units
+            # Flags 2: clear what the game asked for but we can't provide
+            # (menus bit 8; pictures bit 3, mouse bit 5, colours bit 6, sound
+            # bit 7).  Bit 4 (undo) stays: save_undo/restore_undo are implemented.
+            memory[0x10] &= ~0x01 & 0xFF
+            memory[0x11] &= ~(0x08 | 0x20 | 0x40 | 0x80) & 0xFF
     elif game_version <= 3:
         # Flags 1 (0x01): screen-splitting available (5)
         memory[0x01] |= 0x20

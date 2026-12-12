@@ -51,10 +51,16 @@ class DictionaryTable:
         return self.word_count
 
     def find(self, n):
+        """Entry by 1-based entry number."""
         return DictionaryTableEntry(self.dictionary_start + (n - 1) * self.entry_length, self.memory,
                                     self.entry_length, self.abbreviations)
 
+    def entry_at(self, address):
+        """Entry at a memory address, e.g. as returned by find_phrase()."""
+        return DictionaryTableEntry(address, self.memory, self.entry_length, self.abbreviations)
+
     def find_phrase(self, words):
+        """Binary-search for an encoded word; returns the entry's memory address, or None."""
         i = bisect.bisect_left(self.dictionary_keys, words)
         if i < len(self.dictionary_keys) and self.dictionary_keys[i] == DictionaryKey(words):
             # Convert index to memory address

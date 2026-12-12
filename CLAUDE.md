@@ -22,14 +22,15 @@ The game file is hardcoded at the top of `Infocomm.py` — switch between `ZORK1
 
 ## Tests
 
-Tests use `unittest` and live in `infocomm/tests/`. Run from the project root:
+Tests use `unittest` and live in `infocomm/tests/`. Run them all from the project root:
 
 ```bash
-cd infocomm/tests
-python -m unittest ParsingTests
+python -m unittest discover -s infocomm/tests -p "*Tests.py"
 ```
 
-Tests load `../../data/ZORK1.DAT` relative to their location.
+or one module from `infocomm/tests` (`python -m unittest ParsingTests`). Each test file puts `infocomm/` on
+`sys.path` itself and loads game files from `data/` relative to its own location, so the working directory
+doesn't matter. `ParsingTests` uses `ZORK1.DAT`; `AdventTests` uses `ADVENT.Z5` (V5, Inform).
 
 ## Architecture
 
@@ -73,4 +74,4 @@ The interpreter is a single-threaded fetch-decode-execute loop (`Processor.next_
 - Version branching: many functions check `game_version` (1–3 vs 4+) for packed-address arithmetic, object table layout, and globals addressing
 - V1–5: PC start address (header bytes 6–7) is a plain byte address. Only V6+ stores it as a packed address (main routine). Routine *call* addresses in instructions are always packed (×2 for V1–3, ×4 for V4–7)
 - V1–4: routine headers store initial local-variable values (2 bytes each, after the count byte). V5+: no stored values, locals start as 0
-- Imports use bare module names (not package-qualified) when run from inside `infocomm/`; tests use `infocomm.` prefix
+- Imports use bare module names (not package-qualified), in the tests too
