@@ -398,3 +398,52 @@ travelled. Full detail on the clock thresholds driving this in
 `data/trinity_world_clock.md`. Exact safe location (if any — possibly the
 "Underground" room via the Ossuary door) not yet confirmed. Don't start that
 radio countdown until this is worked out.
+
+## SOLVED (2026-12-12): the crumbs are the timer — without them the reset is one turn too early
+
+Live-tested headlessly (`--ui plain --commands`, 6–8 seeds, identical results).
+
+**Why the plain "open cage at the Blockhouse, then go to the tower" plan always dies.**
+Restoring `save_260726_09.sav` (roadrunner in the open cage at Outside Blockhouse)
+and walking `n, ne, e` (the shortest route, 3 moves) to Base of Tower: the reset fires
+on the very turn you leave (`G9C=2`, `G90=3`, already counted down to 2 by the end of
+that turn), the dark window runs out as you arrive at Base ("The searchlight sweeps
+back onto the tower."), then `u` (G9C 2→1) and `u` (1→0) kill you at the Platform.
+The 3-turn window ends while you're still walking.
+
+**What `G90` really is: the searchlight-diversion window.** After the reset, `0x1D6E0`
+counts `G90` down: at 2 it prints *"The harsh light illuminating the tower sweeps away
+suddenly."*, and at 0 it prints *"The searchlight sweeps back onto the tower."* (only
+shown if you're at Base/Landing/Platform/Shack). It also removes the birdcage if it's
+at the Blockhouse, so don't leave the cage there. While `G90≠0` the tower drain is
+skipped. The designers expected you to be **at the tower already** when the dog
+commotion happens.
+
+**The delay mechanism is the bag of crumbs (#402).** In `0x1C5BC`, `L02` is set when the
+bag is in the same place as the roadrunner and `G07` (crumbs left, starts at 5) is
+non-zero. While `L02` is set the reset is held back (`0x1C8A3`→`0x1CD1C`: `G77` counts
+down the pecking at each handful). The reset only fires when the crumbs run out
+(`G07==0`, `G77==0`), so the roadrunner finishes eating, goes for the dog, and the light
+swings away, whether or not you're in the room.
+
+**Confirmed recipe** (from `save_260726_04.sav`, 2 crumbs left, `G99=5`):
+```
+take bag
+sw, sw, sw, sw                 ; -> Outside Blockhouse, roadrunner following (cage not needed)
+drop bag
+wait                           ; until "The bird spies the paper bag and begins to peck..."
+                               ;   (leaving before it starts pecking = no timer, no reset)
+n, ne, e                       ; -> Base of Tower
+wait ...                       ; until "The harsh light illuminating the tower sweeps away suddenly."
+u                              ; IMMEDIATELY (Landing: free, light sweeps back this turn)
+u                              ; Platform: G9C 2->1
+in                             ; Shack: safe. Arrived alive with G9C=1.
+```
+With 2 crumbs the light swung away exactly as I reached Base (5 turns after the pecking
+started). More crumbs means a longer wait at Base, which is safe. Constraints: the dog
+must still be at the Blockhouse when the reset fires (`G99 ≤ 27`), and the Shack is a
+**one-way trip** (`G9C=1` afterwards; going back down kills you), so every other New
+Mexico task must be done first. Every save after the very early ones has `G07=0` (the
+crumbs were dropped and eaten at North of Reservoir in `transcript_260718_01.txt`
+line 435, `drop all`), so the run has to be replayed from a save that still has crumbs.
+`save_260718_02.sav` (Base of Tower, 71 pts, `G99=4`, full bag held) is the best one.

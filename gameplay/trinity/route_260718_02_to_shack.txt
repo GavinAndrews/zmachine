@@ -1,0 +1,92 @@
+nw
+nw
+nw
+enter jeep
+examine dial
+raise antenna
+set walkie to NN
+exit jeep
+se
+se
+se
+se
+se
+e
+s
+u
+open right door
+enter right door
+n
+close door
+turn lantern on
+open cage
+open door
+turn lantern off
+s
+move paper
+take screwdriver
+s
+w
+take knife
+put knife in pocket
+open outer door
+w
+n
+open iron gate
+out
+e
+e
+put bag in cage
+close cage
+drop cage
+drop walkie
+turn lantern on
+se
+u
+take binoculars
+d
+take all
+turn lantern off
+u
+s
+d
+ne
+nw
+wear binoculars
+drop lantern
+take cage
+take walkie
+w
+w
+sw
+w
+s
+s
+examine bunker with binoculars
+look
+ask roadrunner to get steel key
+take key
+n
+n
+n
+n
+unlock padlock with key
+remove padlock
+open box
+drop padlock
+open cage
+take bag
+sw
+sw
+sw
+sw
+drop bag
+wait
+n
+ne
+e
+u
+u
+in
+examine enclosure
+unscrew panel with screwdriver
